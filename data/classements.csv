@@ -1,0 +1,341 @@
+annee,etape,code,nom,places,inscrits,rang_min,rang_max
+2025-26,2A,FITE_USA_S10_TAMU_PA_2627,semestre 10 Texas A&M,4,4,175,436
+2025-26,2A,FITE_TR_S9_UTI_PA_2627,Semestre 9_UT Istanbul,6,6,330,465
+2025-26,2A,FITE_SE_S9_LUND_LI_2627,Semestre 9_Université de Lund,2,2,78,85
+2025-26,2A,FITE_SE_S9_LIT_LI_2627,Semestre 9_Linkoping Institute of Technology,8,8,82,269
+2025-26,2A,FITE_SE_S9_KTH_LI_2627,Semestre 9_Royal Institute of Technology (KTH),2,2,24,24
+2025-26,2A,FITE_SE_DM_KIMP_KTH_LI_2627,Double master KTH Stockholm/ITM - KIMP DM_Royal Institute of Technology (KTH),5,5,97,273
+2025-26,2A,FITE_SE_DD_KTH_SCI_LI_2627,"Diplôme ingénieur spécialisation Eng Mechanics, Vehicle Eng, Aerospace_Royal Institute of Technology/SCI (KTH)",6,6,30,117
+2025-26,2A,FITE_S9_EXP_RA_2627,Semestre 9 Campus de Rabat,24,18,462,1184
+2025-26,2A,FITE_S9_CREDA_PA_2627,PA11 - Création d'entreprise et développement d'activités,24,28,225,1191
+2025-26,2A,FITE_S10_CREDA_PA_2627,PA14 - Création d’entreprise et développement d’activités,24,8,228,1063
+2025-26,2A,FITE_RO_DD_UPB_CL_2627,"Diplôme ingénieur, Université Polytechnique de Bucarest",3,1,778,778
+2025-26,2A,FITE_PL_DD_MOM_ULODZ_CL_2627,"Double diplôme ""Master Smart Manufacturing"" Université de Lodz",6,6,91,954
+2025-26,2A,FITE_PL_DD_HCI_ULODZ_CL_2627,"Double diplôme ""Human Computer Interaction"", Université de Lodz",6,1,504,504
+2025-26,2A,FITE_PA_3A_UTPAN_PA_2627,Semestres 9 et 10_Université technologique de Panama,2,2,552,579
+2025-26,2A,FITE_NO_S9_NTNU_LI_2627,Semestre 9_NTNU,3,3,47,173
+2025-26,2A,FITE_MX_3A_UAY_PA_2627,Semestres 9 et 10_Université Autonome de Yucatan,2,2,254,887
+2025-26,2A,FITE_MX_3A_TECG_PA_2627,Semestres 9 et 10_TEC Guadalajara,2,1,196,196
+2025-26,2A,FITE_MR_SDMR_MR_PA_2_2627,(MR-PA) Sciences de la décision et Management des Risques,15,14,56,1101
+2025-26,2A,FITE_MR_SAR_PA_2_2627,(MR-PA) Systèmes avancés et robotique,14,13,29,1057
+2025-26,2A,FITE_MR_MTI3D_CL_2_2627,"(MR-CL) Management des Technologies Interactives 3D, parcours ingénierie numérique (réalité augmentée/virtuelle) (avec possibilité de contrat de professionalisation)",5,1,595,595
+2025-26,2A,FITE_MR_MTI3D_AN_2_2627,"(MR-AN) Management des Technologies Interactives 3D - parcours Ingénierie du virtuel et Innovation (réalité virtuelle, réalité augmentée, management de projet)",7,2,892,892
+2025-26,2A,FITE_MR_MFFA_PA_2_2627,"(MR-PA) Mécanique des fluides, fondements et applications (parcours aérodynamique, aéroacoustique)",11,8,396,707
+2025-26,2A,FITE_MR_MAGIS_PC_PA_2_2627,(MR)  MAGIS (itinériare Cycle de vie des polymères et composites),7,2,435,1156
+2025-26,2A,FITE_MR_MAGIS_MPS_PA_2_2627,(MR)  MAGIS (itinéraire Machining Process and Simulation),9,6,54,1098
+2025-26,2A,FITE_MR_MAGIS_MF_PA_2_2627,(MR)  MAGIS (itinéraire Mise en forme des métaux et fabrication additive),7,4,163,968
+2025-26,2A,FITE_MR_KIMP_DM_PA_2_2627,(MR-PA) Knowledge Integration in Mechanical Production - KIMP (itinéraire Design and Manufacturing),12,10,447,461
+2025-26,2A,FITE_MR_KIMP_APS_LI_2_2627,(MR-LI) Knowledge Integration in Mechanical Production - KIMP (parcours Advanced Production Systems),6,1,1030,1030
+2025-26,2A,FITE_MR_ITED_BO_2_2627,(MR-BO) Mécanique et Energétique - Ingénierie des Transitions Environnementales et Durables,10,3,617,1083
+2025-26,2A,FITE_MR_INAES_BO_2_2627,(MR-BO) Mécanique et Energétique - Ingénierie en aéronautique et espace,12,12,244,793
+2025-26,2A,FITE_MR_IMCE_PA_2_2627,(MR-PA) Energétique et environnement (parcours Ingénierie des machines de conversion d'énergie),7,6,235,647
+2025-26,2A,FITE_MR_ICI_IC_PA_2_2627,"(MR-PA) Innovation, Conception, Ingénierie (itinéraire Innovation-Conception)",15,7,485,1166
+2025-26,2A,FITE_MR_ICI_DI_PA_2_2627,"(MR-PA) Innovation, Conception, Ingénierie (Itinéraire Design d'Interaction )",11,3,409,827
+2025-26,2A,FITE_MR_I2M_MMSP_ME_2_2627,"(MR-ME) Ingénierie mécanique et matériaux (mention Mécanique, materiaux, structures, procédés - MMSP)",14,10,333,1172
+2025-26,2A,FITE_MR_EN_PA_2_2627,"(MR-PA-BR) Environnement naval (à Brest, Ecole Navale)",9,7,270,735
+2025-26,2A,FITE_MR_E2D2_LI_2_2627,(MR-LI) Energie Electrique et Développement Durable,3,1,726,726
+2025-26,2A,FITE_MR_CPSE_AI_2_2627,(MR-Ai) Cyber-Physical Systems Engineering,10,4,490,978
+2025-26,2A,FITE_MR_BME_NEUROTECH_PA_2_2627,(MR-PA) NeuroTechnologies,6,4,233,648
+2025-26,2A,FITE_MR_BME_BIOMECH_MS2_PA_2_2627,(MR-PA) BioMechanics,12,10,75,699
+2025-26,2A,FITE_MR_BME_BIM_PA_2_2627,(MR-PA) Bio-Imaging (BIM),6,2,899,899
+2025-26,2A,FITE_MR_AM2S_AI_2_2627,(MR-Ai) Advanced Manufacturing and Materials Science,10,2,730,855
+2025-26,2A,FITE_IT_S9_USAL_AI_2627,Semestre 9_Université du Salento,3,1,249,249
+2025-26,2A,FITE_IT_S9_UP_AI_2627,Semestre 9_Université de PISE,2,2,184,277
+2025-26,2A,FITE_IT_S9_UNINA_AI_2627,Semestre 9_Université Federico II de Naples,2,1,200,200
+2025-26,2A,FITE_IT_S9_PT_AI_2627,Semestre 9_Politecnico di Torino,2,2,102,236
+2025-26,2A,FITE_IT_S9_PM_AI_2627,Semestre 9_Politecnico di Milano,6,6,74,157
+2025-26,2A,FITE_IT_S9_PB_AI_2627,Semestre 9_Politecnico di Bari,4,4,265,425
+2025-26,2A,FITE_GR_S9_NTUA_PA_2627,Semestre 9_National Technical University of Athens,10,6,282,345
+2025-26,2A,FITE_GB_S9_USTR_LI_2627,Semestre 9_Université de Strathclyde,5,5,83,407
+2025-26,2A,FITE_FR_S9_ENSMM_CL_2627,"Sortants École Nationale Supérieure de Mécanique et des Microtechniques (SUPMICROTECH-ENSMM), Besançon",3,3,641,791
+2025-26,2A,FITE_FR_DD_MS2SC_PA_2_2627,Sortants_Double diplôme_Université Paris Saclay  Modélisation et Simulation en Mécanique des Structures et Systèmes couplés,5,5,90,382
+2025-26,2A,FITE_FR_DD_IAPP_AI_2627,Sortants _IAPP - Ingénierie d'affaires de projets et de programmes.,35,35,71,1138
+2025-26,2A,FITE_FR_DD_ESTP_PA_2627,Sortants _ESTP (double diplôme),10,4,67,602
+2025-26,2A,FITE_FR_DD_ESSA_ME_2627,Sortants _Ecole Supérieure du Soudage et de ses Applications (ESSA),5,4,206,511
+2025-26,2A,FITE_FR_DD_ENSMA_BO_2627,Sortants_Double diplôme Ecole Nationale Supérieure de Mécanique et d'Aérotechnique (ENSMA),3,2,468,508
+2025-26,2A,FITE_FR_DD_ENAC_BO_2627,Sortants _ENAC (double diplôme),4,3,110,433
+2025-26,2A,FITE_FR_DD_CSUPELEC_LI_2627,Sortants _CentraleSupélec,6,6,3,36
+2025-26,2A,FITE_FR_DD_AGRO_PA_2627,Sortants _Agro ParisTech (Double diplôme),4,2,303,684
+2025-26,2A,FITE_FR_3A_INSTN_PA_2627,"Sortants_3A_INSTN (Saclay, Cadarache)",15,7,115,1124
+2025-26,2A,FITE_FR_3A_INSTN_EAMEA_PA_2627,Sortants_3A_INSTN_EAMEA parcours militaire à Cherbourg,2,2,19,202
+2025-26,2A,FITE_FR_3A_ESTP_PA_2627,Sortants S9-S10 _ESTP (troisième année en France),10,5,260,1055
+2025-26,2A,FITE_ES_S9_UVAL_BO_2627,Semestre 9__Université de Valladolid/ETSII,3,3,496,539
+2025-26,2A,FITE_ES_S9_UPV_BO_2627,Semestre 9_Université de Valence/ETSII,3,3,111,357
+2025-26,2A,FITE_ES_S9_UPB_BO_2627,Semestre 9_Université du Pays Basque/ETSI,3,2,346,470
+2025-26,2A,FITE_ES_S9_UC3_BO_2627,Semestre 9_Université Carlos III,3,2,415,466
+2025-26,2A,FITE_ES_S9_ETSEIB_BO_2627,Semestre 9_Université de Barcelone/ETSEIB,2,1,411,411
+2025-26,2A,FITE_ES_DD_UPM_3S_BO_2627,Diplôme ingénieur _trois semestres_ Université Polytechnique de Madrid/ETSII,4,4,187,379
+2025-26,2A,FITE_ES_DD_UPM_2S_BO_2627,Diplôme ingénieur _deux semestres_ Université Polytechnique de Madrid/ETSII,1,1,350,350
+2025-26,2A,FITE_ES_DD_UPB_BO_2627,Diplôme ingénieur _Université du Pays Basque/ETSI,2,2,182,463
+2025-26,2A,FITE_DE_S9_TUD_ME_2627,Semestre 9_TU Dresden,4,4,355,676
+2025-26,2A,FITE_DE_S9_KIT_ME_2627,Semestre 9_Institut de technologie de Karlsruhe (KIT),3,3,195,315
+2025-26,2A,FITE_DE_S9_HM_ME_2627,Semestre 9_Hochschule Mannheim,4,4,381,536
+2025-26,2A,FITE_CO_S9_UPJ_PA_2627,Semestres 9_Université Pontificia Javeriana,2,2,304,464
+2025-26,2A,FITE_CO_S9_UNAL_PA_2627,Semestres 9_UNAL,2,2,574,668
+2025-26,2A,FITE_CO_DD_UEB_PA_2627,Diplôme ingénieur _Université El Bosque,2,1,473,473
+2025-26,2A,FITE_CO_DD_EIA_PA_2627,Diplôme ingénieur _Université EIA,3,1,486,486
+2025-26,2A,FITE_CO_3A_UNIANDES_PA_2627,Semestres 9 et 10_Université de Los Andes-UNIANDES,2,3,482,864
+2025-26,2A,FITE_CO_3A_EIA_PA_2627,Semestres 9 et 10 _Ecole d'Ingénieurs d'Antioquia (EIA),1,1,214,214
+2025-26,2A,FITE_CDN_S9_UT_CH_2627,Semestre 9_Université de Toronto,4,2,168,169
+2025-26,2A,FITE_BR_DD_USP_PA_2627,Diplôme ingénieur _Université de Sao Paulo,3,2,428,828
+2025-26,2A,FITE_BR_DD_UFRJ_PA_2627,Diplôme ingénieur _Université Fédérale de Rio de Janeiro,6,4,856,1149
+2025-26,2A,FITE_BR_DD_UFES_PA_2627,Diplôme ingénieur _Université Fédérale de Espirito Santo,3,3,1118,1118
+2025-26,2A,FITE_BR_3A_USP_PA_2627,Semestres 9 et 10_Université de Sao Paulo,2,1,622,622
+2025-26,2A,FITE_BR_3A_UNICAMP_PA_2627,Semestres 9 et 10_UNICAMP,2,2,702,844
+2025-26,2A,FITE_BR_3A_UNESP_PA_2627,Semestres 9 et 10_UNESP Sao Paulo,2,1,847,847
+2025-26,2A,FITE_BR_3A_UFRJ_PA_2627,Semestres 9 et 10_Université Fédérale de Rio de Janeiro,2,2,637,706
+2025-26,2A,FITE_BR_3A_UFMG_PA_2627,Semestres 9 et 10_Universidade Federal de Minas Gerais,2,2,1007,1021
+2025-26,2A,FITE_BR_3A_UFES_PA_2627,Semestres 9 et 10_Université Fédérale de Espirito Santo,2,2,1091,1091
+2025-26,2A,FITE_BR_3A_UFC_PA_2627,Semestres 9 et 10_Université Fédérale de Ceara,2,2,515,1180
+2025-26,2A,FITE_BR_3A_UFBA_PA_2627,Semestres 9 et 10_Université fédérale de Bahia,4,2,654,691
+2025-26,2A,FITE_BR_3A_IMI_PA_2627,Semestres 9 et 10_Institut militaire d'ingénierie,2,2,105,973
+2025-26,2A,FITE_BR_3A_ESTACIO_PA_2627,Semestres 9 et 10_Universidade Estácio,2,1,1052,1052
+2025-26,2A,FITE_AR_S9_UNCU_PA_2627,Semestres 9_Université Nationale de Cuyo,2,1,526,526
+2025-26,2A,FITE_AR_S9_UNCO_PA_2627,Semestres 9_Université Nationale de Cordoba,2,1,644,644
+2025-26,2A,FITE_AR_S9_ITBA_PA_2627,Semestres 9 _Instituto Tecnologico de Buenos Aires,2,2,305,445
+2025-26,2A,FITE_AR_DD_UNCO_PA_2627,Diplôme ingénieur _Université Nationale de Cordoba,3,2,159,889
+2025-26,2A,FITE_AR_3A_UNL_PA_2627,Semestres 9 et 10_Université Nationale du Littoral,2,1,840,840
+2025-26,2A,FITE_AR_3A_UNCO_PA_2627,Semestres 9 et 10_Université Nationale de Cordoba,2,2,404,670
+2025-26,2A,FITE_AR_3A_UA_PA_2627,Semestres 9 et 10_Université Austral,2,1,834,834
+2025-26,2A,FITE_3A_UGV_CP_CL_2627,CL3 - Usine du Futur 4.0 : du protoypage 3D à l'UGV (PROTeUS) en Contrat d'alternance,10,8,149,1051
+2025-26,2A,FITE_3A_TETRA_CP_LI_2627,LI1 - Ingénierie des transports terrestres en Contrat d'alternance,6,2,392,533
+2025-26,2A,FITE_3A_SISYF_CP_PA_2627,PA5 - Simulation des systèmes fluides en Contrat d'alternance,12,3,733,784
+2025-26,2A,FITE_3A_PROVIR_CP_PA_2627,PA1 - Prototypage virtuel en Contrat d'alternance,12,4,819,1105
+2025-26,2A,FITE_3A_MANAGIN_CP_AN_2627,AN1 - Management de l'innovation en Contrat d'alternance,30,24,8,1036
+2025-26,2A,FITE_3A_ISYNUC_CP_LI_2627,LI5 - Ingénierie des Systèmes Nucléaires : Fonctionnement et Pilotage en Contrat d'alternance,12,2,328,741
+2025-26,2A,FITE_3A_IPI_CP_AN_2627,AN2 - Ingénierie des procédés innovants en Contrat d'alternance,24,15,1,1165
+2025-26,2A,FITE_3A_INNUI_CP_AI_2627,AI1 -INgénierie NUmérique (de produits et systèmes) pour l’Industrie du futur en Contrat d'alternance,24,1,904,904
+2025-26,2A,FITE_3A_IGDC_CP_AN_2627,AN3 - Ingénierie et gestion durable de la construction en Contrat d'alternance,20,1,451,451
+2025-26,2A,FITE_3A_IFMAT_CP_PA_2627,PA6 - Ingénierie des fluides et des machines tournantes en Contrat d'alternance,10,2,780,807
+2025-26,2A,FITE_3A_GICLOG_CP_PA_2627,PA9 - Gestion Industrielle et chaîne logistique globale en Contrat d'alternance,24,20,319,994
+2025-26,2A,FITE_3A_GESIND_CP_LI_2627,LI3 - Gestion industrielle en Contrat d'alternance,6,4,332,651
+2025-26,2A,FITE_3A_ENERGIES_CP_AI_2627,AI3 - Enjeux énergétiques et ingénierie des systèmes bas carbone en Contrat d'alternance,26,9,299,916
+2025-26,2A,FITE_3A_EFFIGENIE_CP_LI_2627,LI4 - Efficacité énergétique et transition écologique pour l'industrie en Contrat d'alternance,4,3,103,103
+2025-26,2A,FITE_3A_ECOBS_CP_CL_2627,CL4 - ECOBS : Eco-conception de Biens et de Services (Institut de Chambéry) en Contrat d'alternance,30,7,242,869
+2025-26,2A,FITE_3A_CMS_CP_PA_2627,PA15 - Ingénierie durable et Innovation responsable pour la transition en territoires en contrat d'alternance ou sous statut d'étudiant,24,8,,
+2025-26,2A,FITE_3A_BOIS_CP_CL_2627,"CL1 - Bois : Une ressource locale pour la construction durable, en Contrat d'alternance",12,4,517,1041
+2025-26,2A,FITE_3A_2PG_CP_ME_2627,ME2 - Pilotage de la Performance Globale en Contrat d'alternance,24,3,413,1181
+2023-24,1A,FITE_GB_MSC_IMPC_AME_LI_2526,MSc in Advanced Mechanical Engineering_Imperial College,2,2,6,9
+2023-24,1A,FITE_GB_MSC_IMPC_ACM_LI_2526,"MSc in Advanced Computational Methods for Aeronautics, Flow Management and Fluid - Structure Interaction_Imperial College",2,2,12,22
+2023-24,1A,FITE_GB_MSC_IMPC_CM_LI_2526,MSc in Composite Materials_Imperial College,2,2,25,47
+2023-24,1A,FITE_GB_MSC_UHWT_RED_LI_2526,"MSc in Renewable Energy Development_Université de Heriot-Watt, site Orcades",2,1,49,49
+2023-24,1A,FITE_CDN_DD_EPM_GC_CH_2526,Maîtrise en Génie civil_Ecole Polytechnique de Montréal,2,2,14,57
+2023-24,1A,FITE_CDN_DD_EPM_GM_CH_2526,Maîtrise en Génie Mécanique_Ecole Polytechnique de Montréal,4,4,7,77
+2023-24,1A,FITE_USA_MSC_AERO_GTL_ME_2526,"MSc in Aerospace Engineering (5 mois à Georgia Tech Europe, 6 mois stage de fin d’études et 10 mois à Atlanta)_Georgia Tech Europe et Atlanta",17,9,5,101
+2023-24,1A,FITE_JP_3A_ITT_PA_2526,Semestres 9 et 10 - programme YSEP focused on research_Institut de technologie de Tokyo,2,2,1,105
+2023-24,1A,FITE_ROK_3A_KAIST_AN_2526,Semestres 9 et 10 _KAIST,2,2,53,112
+2023-24,1A,FITE_CDN_S9_ETS_CH_2526,Semestre 9_Ecole Technique Supérieure de Montréal,5,5,62,131
+2023-24,1A,FITE_GB_MSC_UCRA_AD_LI_2526,MSc in Aerospace Dynamics_Université de Cranfield,2,2,19,132
+2023-24,1A,FITE_BR_DD_UFRJ_PA_2526,Diplôme ingénieur _Université Fédérale de Rio de Janeiro,6,2,153,153
+2023-24,1A,FITE_AUS_S8_GIM_QUT_PA_2425,Semestre 8_Queensland University of Technology et Master IMCE (campus de Paris),1,1,155,155
+2023-24,1A,FITE_NZ_S9_UAUC_PA_2526,Semestre 9_Université d'Auckland,2,2,88,157
+2023-24,1A,FITE_AUS_MSC_UMEL_EPM_PA_2526,Master of Engineering Management avec spécialités Change Management ou Project Management_Université de Melbourne,3,3,39,160
+2023-24,1A,FITE_CDN_DD_EPM_GI_CH_2526,Maîtrise en Génie Industriel_Ecole Polytechnique de Montréal,4,4,34,162
+2023-24,1A,FITE_AUS_MSC_UMEL_EEES_PA_2526,Master of Engineering Science avec spécialité en Environmental Systems Engineering_Université de Melbourne,3,3,81,169
+2023-24,1A,FITE_AUS_S9_UNSW_PA_2526,Semestre 9 Expertise en Energy Engineering_Université de New South Wales,4,4,8,184
+2023-24,1A,FITE_AUS_MSC_UQUE_MSCE_PA_2526,"Master of Engineering Science (MEngSc) avec spécialités Materials Science, Civil Engineering, Electrical Engineering_ Université de Queensland",2,2,82,192
+2023-24,1A,FITE_NZ_MSC_UAUC_ME_PA_2526,Master of Engineering Studies avec spécialités en Mechanical Engineering,2,2,140,203
+2023-24,1A,FITE_CDN_DD_ULAV_GM_CH_2526,Maîtrise en Génie mécanique_Université de Laval-Alérion,3,3,107,206
+2023-24,1A,FITE_JP_3A_MIE_PA_2526,Semestres 9 et 10 _Université MIE,4,3,68,219
+2023-24,1A,FITE_CDN_S9_USHE_CH_2526,Semestre 9_Université de Sherbrooke,5,5,26,237
+2023-24,1A,FITE_CDN_S8_GIM_EPM_CH_2425,Semestre 8 Ecole Polytechnique de Montréal,5,5,30,238
+2023-24,1A,FITE_AUS_MSC_UQUE_MEI_PA_2526,Master of Entrepreneurship and Innovation (MEI)_Université de Queensland,4,4,55,258
+2023-24,1A,FITE_CDN_DD_ETS_GM_CH_2526,Maîtrise en Génie Mécanique_Ecole Technique Supérieure de Montréal,7,7,42,269
+2023-24,1A,FITE_SE_S8_GIM_WU_LI_2425,Semestre 8 West University,3,4,111,275
+2023-24,1A,FITE_GB_S8_GIM_UHWT_LI_2425,Semestre 8 Heriot-Watt,3,1,290,290
+2023-24,1A,FITE_HU_S8_GIM_BME_CL_2425,Semestre 8 Budapest University of Technology and Economics,4,4,213,307
+2023-24,1A,FITE_AUS_S9_UMEL_PA_2526,Semestre 9 (Civil Engineering)_Université de Melbourne,2,2,280,310
+2023-24,1A,FITE_GB_MSC_USOU_LI_2526,MSc in Maritime Engineering Science_Université de Southampton,2,1,320,320
+2023-24,1A,FITE_AUS_S9_UQUE_PA_2526,Semestre 9 (Environmental Science)_ Université du Queensland,4,4,159,357
+2023-24,1A,FITE_CDN_DD_ETS_GC_CH_2526,Maîtrise en Génie de la construction_Ecole Technique Supérieure de Montréal,4,4,198,367
+2023-24,1A,FITE_GB_MSC_UHWT_REE_LI_2526,MSc in Renewable Energy Engineering_Université de Heriot-Watt,2,1,372,372
+2023-24,1A,FITE_GB_MSC_UCRA_EMMS_LI_2526,MSc in Engineering and Management of Manufacturing system_Université de Cranfield,3,2,51,385
+2023-24,1A,FITE_GB_MSC_USTR_ED_LI_2526,MSc in Design Engineering _Université de Strathclyde,1,1,400,400
+2023-24,1A,FITE_CDN_DD_UQAR_ING_CH_2526,Maîtrise en Ingénierie_Université du Québec à Rimouski,4,1,402,402
+2023-24,1A,FITE_USA_S8_GIM_TAMU_PA_2425,Semestre 8 Texas A&M,4,3,247,407
+2023-24,1A,FITE_CDN_DD_ETS_GCP_CH_2526,"Maîtrise en Génie, avec concentration personnalisée_Ecole Technique Supérieure de Montréal",3,3,361,409
+2023-24,1A,FITE_CDN_DD_USHE_GC_CH_2526,Maîtrise en Génie civil_Université de Sherbrooke,3,2,396,440
+2023-24,1A,FITE_GB_MSC_UCRA_AVD_LI_2526,MSc in Aerospace Vehicle Design_Université de Cranfield,2,2,246,462
+2023-24,1A,FITE_GB_MSC_USTR_ME_LI_2526,MSc Engineering Management for Process Excellence _Université de Strathclyde,1,1,468,468
+2023-24,1A,FITE_CO_3A_UNAL_PA_2526,Semestres 9 et 10_Université UNAL,3,1,489,489
+2023-24,1A,FITE_GB_MSC_UCRA_TP_LI_2526,MSc in Thermal Power_Université de Cranfield,3,2,419,493
+2023-24,1A,FITE_USA_MSC_MECH_GTL_ME_2526,"MSc in Mechanical Engineering (5 mois à Georgia Tech Europe, 6 mois stage de fin d’études et 5 mois à Atlanta)_Georgia Tech Europe et Atlanta",34,28,10,494
+2023-24,1A,FITE_GB_MSC_UCRA_AM_LI_2526,MSc in Advanced Materials_Université de Cranfield,2,1,504,504
+2023-24,1A,FITE_CO_3A_UPJ_PA_2526,Semestres 9 et 10_Université Pontificia Javeriana,1,2,471,539
+2023-24,1A,FITE_GB_MSC_UHWT_ENG_LI_2526,MSc in Energy_Université de Heriot-Watt,2,1,543,543
+2023-24,1A,FITE_CDN_DD_ULAV_GC_CH_2526,Maîtrise en Génie civil_Université de Laval-Alérion,3,3,102,549
+2023-24,1A,FITE_CZ_S8_GIM_UTB_CL_2425,"Semestre 8 Génie Mécanique, Université de Technologie de Brno",5,5,328,555
+2023-24,1A,FITE_APPFITE_AN_2425,Programme Grande Ecole (PGE) par la voie de l’apprentissage 2A-3A_ENSAM,2,1,556,556
+2023-24,1A,FITE_CDN_DD_ETS_GPA_CH_2526,Maîtrise en Génie de la production automatisée_Ecole Technique Supérieure de Montréal,4,4,288,567
+2023-24,1A,FITE_GB_MSC_UCRA_AME_LI_2526,MSc in Advanced Mechanical Engineering_Université de Cranfield,4,2,512,578
+2023-24,1A,FITE_CDN_DD_USHE_GM_CH_2526,Maîtrise en Génie Mécanique_Université de Sherbrooke,7,5,293,586
+2023-24,1A,FITE_GB_MSC_UHWT_PE_LI_2526,MSc in Petroleum Engineering_Université de Heriot-Watt,2,1,636,636
+2023-24,1A,FITE_GB_MSC_USTR_BE1_LI_2526,MSc in Biomedical Engineering_Université de Strathclyde,1,1,655,655
+2023-24,1A,FITE_GB_MSC_UCAR_AME_2526,MSc in Advanced Mechanical Engineering_Université de Cardiff,3,1,663,663
+2023-24,1A,FITE_GB_MSC_UBRI_LI_2526,MSc in Robotics_Université de Bristol,3,1,674,674
+2023-24,1A,FITE_MY_S8_GIE_UTP_CL_2425,"Semestre 8 Génie Industriel, Université de Technologie de Petronas",10,6,479,709
+2023-24,1A,FITE_BR_3A_UFRJ_PA_2526,Semestres 9 et 10_Université Fédérale de Rio de Janeiro,2,2,502,710
+2023-24,1A,FITE_GB_MSC_USTR_EE_LI_2526,MSc in Environmental Entrepreneurship_Université de Strathclyde,1,1,722,722
+2023-24,1A,FITE_CN_S9_UNUAA_AN_2526,Semestre 9_Nanjing University of Aeronautics and Astronautics,4,4,348,733
+2023-24,1A,FITE_CDN_DD_UQAR_GP_CH_2526,Maîtrise en gestion de projets_Université du Québec à Rimouski,4,1,750,750
+2023-24,1A,FITE_CDN_DD_UQARL_IGP_CH_2526,"Maîtrise en Ingénierie et Gestion de Projets_Université du Québec à Rimouski, site Lévis",8,8,172,774
+2023-24,1A,FITE_MY_S8_GIM_UTP_CL_2425,"Semestre 8 Génie Mécanique, Université de Technologie de Petronas",10,6,336,777
+2023-24,1A,FITE_FR_DD_ENAV_PA_2526,Sortants _Ecole Navale (Brest),6,5,391,796
+2023-24,1A,FITE_DE_S8_GIM_RWTH_ME_2425,Semestre 8 RWTH Aachen,4,4,537,818
+2023-24,1A,FITE_GB_MSC_UCRA_AE_LI_2526,MSc in Automotive Engineering_Université de Cranfield,3,3,84,840
+2023-24,1A,FITE_BR_DD_USP_PA_2526,Diplôme ingénieur _Université de Sao Paulo,3,2,305,907
+2023-24,1A,FITE_USA_MSC_PA_2526,Master USA. Les cursus proposés sont regroupés par thème. Ils sont consultables sur ETRE (mes études/FITE/vœux),36,22,46,922
+2023-24,1A,FITE_GB_MSC_ULAN_BA_LI_2526,MSc in Business Analytics_Université de Lancaster,2,1,939,939
+2023-24,1A,FITE_IND_3A_IITK_AN_2526,Semestres 9 et 10 _Institut indien de technologie de Kanpur,4,1,940,940
+2023-24,1A,FITE_BR_S8_GIM_UFES_PA_2425,Semestre 8_Université Fédérale de Espirito Santo,10,7,191,945
+2023-24,1A,FITE_BR_3A_UNICAMP_PA_2526,Semestres 9 et 10_UNICAMP,2,2,817,946
+2023-24,1A,FITE_PL_S8_GIM_ULODZ_CL_2425,"Semestre 8 Génie Mécanique, International Faculty of Engineering, Université de Lodz",10,3,296,949
+2023-24,1A,FITE_FR_DD_IFPS_PA_2526,Sortants _IFP School (Double diplôme),6,5,29,951
+2023-24,1A,FITE_CN_S9_USOE_AN_2526,Semestre 9_Université de South-East,4,3,461,956
+2023-24,1A,FITE_BR_3A_IMI_PA_2526,Semestres 9 et 10_Institut militaire d'ingénierie,2,2,768,965
+2023-24,1A,FITE_IGDC_AN_2425,Parcours Ingénierie et gestion durable de la construction (IGDC) Angers sous statut étudiant 2A-3A_ENSAM,12,6,113,992
+2023-24,1A,FITE_BR_3A_UBRA_PA_2526,Semestres 9 et 10_Université de Brasilia,5,1,995,995
+2023-24,1A,FITE_MA_S8_GIM_EAMR_2425,"Semestre 8 Génie Mécanique et Industriel, Campus Arts & Métiers de Rabat",12,5,264,1003
+2023-24,1A,FITE_CN_S9_UCQG_AN_2526,Semestre 9_Université de Chongqing,4,3,478,1004
+2023-24,1A,FITE_BR_3A_UNESP_PA_2526,Semestres 9 et 10_UNESP Sao Paulo,2,2,767,1043
+2023-24,1A,FITE_DE_DD_KIT_ME_2526,Diplôme ingénieur _Institut de technologie de Karlsruhe,40,21,23,1049
+2023-24,1A,FITE_BR_3A_UFMG_PA_2526,Semestres 9 et 10_Universidade Federal de Minas Gerais,2,1,1055,1055
+2023-24,1A,FITE_CN_DD_GI_AN_2526,Master à Pékin_Université de Beihang,4,2,212,1064
+2023-24,2A,FITE_FR_DD_AGRO_PA_2425,Sortants _Agro ParisTech (Double diplôme),4,2,7,7
+2023-24,2A,FITE_SE_S9_KTH_LI_2425,Semestre 9_Royal Institute of Technology (KTH),2,1,33,33
+2023-24,2A,FITE_SE_S9_LUND_LI_2425,Semestre 9_Université de Lund,2,1,41,41
+2023-24,2A,FITE_FR_DD_CSUPELEC_LI_2425,Sortants _CentraleSupélec,6,6,13,60
+2023-24,2A,FITE_IT_S9_PM_AI_2425,Semestre 9_Politecnico di Milano,6,4,50,80
+2023-24,2A,FITE_NO_S9_NTNU_LI_2425,Semestre 9_NTNU,3,3,105,131
+2023-24,2A,FITE_SE_S9_LIT_LI_2425,Semestre 9_Linkoping Institute of Technology,5,5,14,134
+2023-24,2A,FITE_SE_DD_KTH_SCI_LI_2425,"Diplôme ingénieur spécialisation Eng Mechanics, Vehicle Eng, Aerospace_Royal Institute of Technology/SCI (KTH)",12,9,2,136
+2023-24,2A,FITE_IT_S9_PT_AI_2425,Semestre 9_Politecnico di Torino,2,2,122,159
+2023-24,2A,FITE_FR_DD_ENSMA_BO_2425,Sortants_Double diplôme Ecole Nationale Supérieure de Mécanique et d'Aérotechnique (ENSMA),3,3,163,192
+2023-24,2A,FITE_IT_S9_UNINA_AI_2425,Semestre 9_Université Federico II de Naples,2,2,197,198
+2023-24,2A,FITE_FR_S9_ENSMM_CL_2425,"Sortants École Nationale Supérieure de Mécanique et des Microtechniques (SUPMICROTECH-ENSMM), Besançon",3,3,110,208
+2023-24,2A,FITE_CO_DD_UEAFIT_PA_2425,Diplôme ingénieur _Université EAFIT,2,1,210,210
+2023-24,2A,FITE_ES_DD_UPM_2S_BO_2425,Diplôme ingénieur _deux semestres_ Université Polytechnique de Madrid/ETSII,1,1,212,212
+2023-24,2A,FITE_DE_S9_KIT_ME_2425,Semestre 9_Institut de technologie de Karlsruhe (KIT),3,3,98,270
+2023-24,2A,FITE_IT_S9_USAL_AI_2425,Semestre 9_Université du Salento,3,3,175,284
+2023-24,2A,FITE_IT_S9_UP_AI_2425,Semestre 9_Université de PISE,2,2,203,287
+2023-24,2A,FITE_DE_S9_TUD_ME_2425,Semestre 9_TU Dresde,4,1,307,307
+2023-24,2A,FITE_FR_DD_ENAC_BO_2425,Sortants _ENAC (double diplôme),4,3,254,321
+2023-24,2A,FITE_3A_UGV_CP_CL_2425,CL3 - Usine du Futur 4.0 : du protoypage 3D à l'UGV (PROTeUS) en Contrat de Professionnalisation,10,2,27,343
+2023-24,2A,FITE_MR_BME_BIN_PA_2_2425,(MR-PA) Bio-engineering and Innovations in Neurosciences - BIN,6,6,29,366
+2023-24,2A,FITE_USA_S10_TAMU_PA_2425,semestre 10 Texas A&M,4,4,224,368
+2023-24,2A,FITE_AR_3A_UNCU_PA_2425,Semestres 9 et 10_Université Nationale de Cuyo,1,1,379,379
+2023-24,2A,FITE_SE_DM_KIMP_KTH_LI_2425,Double master KTH Stockholm/ITM - KIMP DM_Royal Institute of Technology (KTH),5,5,139,386
+2023-24,2A,FITE_ES_S9_UVAL_BO_2425,Semestre 9__Université de Valladolid/ETSII,3,3,237,417
+2023-24,2A,FITE_GB_S9_USTR_LI_2425,Semestre 9_Université de Strathclyde,5,5,109,419
+2023-24,2A,FITE_USA_MSC_GTL_ME_2425,"MSc in Mechanical Engineering (5 mois à Georgia Tech Europe, 6 mois stage de fin d’études et 5 mois à Atlanta)_Georgia Tech Europe et Atlanta",30,19,20,437
+2023-24,2A,FITE_ES_S9_UC3_BO_2425,Semestre 9_Université Carlos III,3,3,267,440
+2023-24,2A,FITE_FR_3A_INSTN_PA_2425,"Sortants_3A_INSTN (Saclay, Cadarache)",15,13,86,450
+2023-24,2A,FITE_USA_S10_TTU_PA_2425,semestre 10 Texas Tech,2,2,393,455
+2023-24,2A,FITE_ES_S9_UPB_BO_2425,Semestre 9_Université du Pays Basque/ETSI,3,3,414,477
+2023-24,2A,FITE_DE_S9_HM_ME_2425,Semestre 9_Hochschule Mannheim,4,3,431,483
+2023-24,2A,FITE_BR_3A_IMI_PA_2425,Semestres 9 et 10_Institut militaire d'ingénierie,2,1,505,505
+2023-24,2A,FITE_ES_DD_UPM_3S_BO_2425,Diplôme ingénieur _trois semestres_ Université Polytechnique de Madrid/ETSII,3,3,460,540
+2023-24,2A,FITE_MX_3A_TECG_PA_2425,Semestres 9 et 10_TEC Guadalajara,2,2,436,564
+2023-24,2A,FITE_FR_DD_UPS_PA_2_2425,Sortants_Université Paris Saclay  Modélisation et Simulation en Mécanique des Structures et Systèmes couplés,3,3,332,565
+2023-24,2A,FITE_MR_MAGIS_PC_PA_2_2425,(MR)  MAGIS (parcours Cycle de vie des polymères et composites),6,1,575,575
+2023-24,2A,FITE_FR_DD_ESSA_ME_2425,Sortants _Ecole Supérieure du Soudage et de ses Applications (ESSA),5,5,344,592
+2023-24,2A,FITE_CO_3A_UNIANDES_PA_2425,Semestres 9 et 10_Université de Los Andes-UNIANDES,2,1,595,595
+2023-24,2A,FITE_MR_MAGIS_MF_PA_2_2425,(MR)  MAGIS (parcours Mise en forme des métaux et fabrication additive),5,1,599,599
+2023-24,2A,FITE_3A_GESIND_CP_LI_2425,LI3 - Gestion industrielle en contrat de professionnalisation,6,6,251,615
+2023-24,2A,FITE_BR_3A_UFRJ_PA_2425,Semestres 9 et 10_Université Fédérale de Rio de Janeiro,2,1,622,622
+2023-24,2A,FITE_3A_SMILE_CP_LI_2425,LI2 - Systèmes mécatroniques pour l'innovation industrielle en contrat de professionnalisation,6,3,302,656
+2023-24,2A,FITE_3A_GICLOG_CP_PA_2425,PA9 - Gestion Industrielle et chaîne logistique globale en contrat de professionnalisation,24,15,127,663
+2023-24,2A,FITE_TR_S9_UTI_PA_2425,Semestre 9_UT Istanbul,6,6,389,667
+2023-24,2A,FITE_CO_3A_ULC_PA_2425,Semestres 9 et 10_Université Libre de Colombie,1,1,671,671
+2023-24,2A,FITE_MR_E2D2_LI_2_2425,(MR-LI) Energie Electrique et Développement Durable,4,2,443,697
+2023-24,2A,FITE_IT_S9_PB_AI_2425,Semestre 9_Politecnico di Bari,4,3,325,704
+2023-24,2A,FITE_RO_DD_UPB_CL_2425,"Diplôme ingénieur, Université Polytechnique de Bucarest",3,2,218,708
+2023-24,2A,FITE_MX_3A_UAY_PA_2425,Semestres 9 et 10_Université Autonome de Yucatan,2,2,44,731
+2023-24,2A,FITE_CO_3A_UDN_PA_2425,Semestres 9 et 10_Université del Norte,1,1,734,734
+2023-24,2A,FITE_PA_3A_UTPAN_PA_2425,Semestres 9 et 10_Université technologique de Panama,2,1,740,740
+2023-24,2A,FITE_3A_BOIS_CP_CL_2425,"CL1 - Bois : Une ressource locale pour la construction durable, en Contrat de Professionnalisation",12,7,47,743
+2023-24,2A,FITE_MR_SDMR_MR_PA_2_2425,(MR-PA) Sciences de la décision et Management des Risques,15,14,52,744
+2023-24,2A,FITE_MR_BME_BIM_PA_2_2425,(MR-PA) Bio-Imaging (BIM),6,2,93,745
+2023-24,2A,FITE_MR_I2M_MMSP_ME_2_2425,"(MR-ME) Ingénierie mécanique et matériaux (mention Mécanique, materiaux, structures, procédés - MMSP)",13,2,144,755
+2023-24,2A,FITE_FR_3A_ESTP_PA_2425,Sortants S9-S10 _ESTP (troisième année en France),10,10,65,758
+2023-24,2A,FITE_MX_3A_UGD_PA_2425,Semestres 9 et 10_Université de Guadalajara,2,2,764,781
+2023-24,2A,FITE_MR_INAES_BO_2_2425,(MR-BO) Mécanique et Energétique - Ingénierie en aéronautique et espace,12,11,1,787
+2023-24,2A,FITE_BR_3A_USP_PA_2425,Semestres 9 et 10_Université de Sao Paulo,2,2,581,835
+2023-24,2A,FITE_AR_3A_UA_PA_2425,Semestres 9 et 10_Université Austral,2,1,842,842
+2023-24,2A,FITE_MR_MAGIS_ER_PA_2_2425,(MR)  MAGIS (parcours Endommagement et Rupture des matériaux et des structures ),8,3,670,852
+2023-24,2A,FITE_MR_EN_PA_2_2425,"(MR-PA-BR) Environnement naval (à Brest, Ecole Navale)",10,8,179,854
+2023-24,2A,FITE_MR_BME_BIOMECH_PA_2_2425,(MR-PA) Bio-mechanics - BioMech,12,8,97,867
+2023-24,2A,FITE_FR_DD_ESTP_PA_2425,Sortants _ESTP (double diplôme),10,3,416,884
+2023-24,2A,FITE_MR_KIMP_DM_PA_2_2425,(MR-PA) Knowledge Integration in Mechanical Production - KIMP (parcours Design and Manufacturing),7,4,150,886
+2023-24,2A,FITE_BR_DD_USP_PA_2425,Diplôme ingénieur _Université de Sao Paulo,3,2,696,901
+2023-24,2A,FITE_MR_MFFA_PA_2425,"(MR-PA) Mécanique des fluides, fondements et applications (parcours aérodynamique, aéroacoustique)",8,9,180,906
+2023-24,2A,FITE_3A_ENERGIES_CP_AI_2425,AI3 - Enjeux énergétiques et ingénierie des systèmes bas carbone,26,11,250,920
+2023-24,2A,FITE_MR_ITED_BO_2_2425,(MR-BO) Mécanique et Energétique - Ingénierie des Transitions Environnementales et Durables,10,4,196,923
+2023-24,2A,FITE_3A_PROVIR_CP_PA_2425,PA1 - Prototypage virtuel en contrat de professionnalisation,12,1,939,939
+2023-24,2A,FITE_MR_MAGIS_MPS_PA_2_2425,(MR)  MAGIS (parcours Machining Process and Simulation),9,5,88,953
+2023-24,2A,FITE_MR_IMCE_PA_2425,(MR-PA) Energétique et environnement (parcours Ingénierie des machines de conversion d'énergie),10,11,154,964
+2023-24,2A,FITE_PL_DD_MOM_ULODZ_CL_2425,"Double diplôme ""Master Smart Manufacturing"" Université de Lodz",6,1,973,973
+2023-24,2A,FITE_MR_SMI_LI_2_2425,(MR-LI) Sciences Mécaniques en Ingénierie,10,3,633,982
+2023-24,2A,FITE_MX_3A_UIA_PA_2425,Semestres 9 et 10_Université Ibero-americana,2,1,1018,1018
+2023-24,2A,FITE_FR_DD_IAPP_AI_2425,Sortants _IAPP - Ingénierie d'affaires de projets et de programmes.,25,27,137,1019
+2023-24,2A,FITE_MR_ICI_DI_PA_2_2425,"(MR-PA) Innovation, Conception, Ingénierie (Parcours Design d'Interaction )",4,3,401,1040
+2023-24,2A,FITE_3A_TETRA_CP_LI_2425,LI1 - Ingénierie des transports terrestres en contrat de professionnalisation,6,4,693,1045
+2023-24,2A,FITE_S10_CREDA_PA_2425,PA14 - Création d’entreprise et développement d’activités,24,20,294,1055
+2023-24,2A,FITE_BR_3A_UNESP_PA_2425,Semestres 9 et 10_UNESP Sao Paulo,2,2,1036,1058
+2023-24,2A,FITE_MR_CPSE_AI_2_2425,(MR-Ai) Cyber-Physical Systems Engineering,10,5,247,1062
+2023-24,2A,FITE_3A_SISYF_CP_PA_2425,PA5 - Simulation des systèmes fluides en contrat de professionnalisation,4,3,214,1065
+2023-24,2A,FITE_BR_DD_UFRJ_PA_2425,Diplôme ingénieur _Université Fédérale de Rio de Janeiro,6,2,572,1087
+2023-24,2A,FITE_ES_DD_UPB_BO_2425,Diplôme ingénieur _Université du Pays Basque/ETSI,2,2,601,1088
+2023-24,2A,FITE_3A_LOWTECH_CP_CH_2425,CH3 - LowTech et développement durable  en contrat de professionnalisation,10,2,1095,1095
+2023-24,2A,FITE_MR_MTI3D_AN_2_2425,"(MR-AN) Management des Technologies Interactives 3D - parcours Ingénierie du virtuel et Innovation (réalité virtuelle, réalité augmentée, management de projet)",7,5,273,1097
+2023-24,2A,FITE_3A_IFMAT_CP_PA_2425,PA6 - Ingénierie des fluides et des machines tournantes en contrat de professionnalisation,10,8,174,1141
+2023-24,2A,FITE_3A_IPI_CP_AN_2425,AN2 - Ingénierie des procédés innovants en contrat de professionnalisation,24,13,73,1148
+2023-24,2A,FITE_MR_SAR_PA_2_2425,(MR-PA) Systèmes avancés et robotique,16,17,248,1149
+2023-24,2A,FITE_3A_MANAGIN_CP_AN_2425,AN1 - Management de l'innovation en contrat de professionnalisation,30,27,22,1151
+2023-24,2A,FITE_3A_ECOBS_CP_CL_2425,CL4 - ECOBS : Eco-conception de Biens et de Services (Institut de Chambéry) en Contrat de Professionnalisation,20,16,232,1154
+2023-24,2A,FITE_MR_ICI_IC_PA_2_2425,"(MR-PA) Innovation, Conception, Ingénierie (parcours Innovation-Conception)",6,5,279,1158
+2023-24,2A,FITE_S9_LOWTECH_CH_2425,CH3 - LowTech et développement durable,12,9,506,1175
+2023-24,2A,FITE_S9_CREDA_PA_2425,PA11 - Création d'entreprise et développement d'activités,24,25,76,1183
+2023-24,2A,FITE_3A_2PG_CP_ME_2425,ME2 - Pilotage de la Performance Globale en Contrat de Professionnalisation,24,13,821,1190
+2023-24,2A,FITE_PL_DD_HCI_ULODZ_CL_2425,"Double diplôme ""Human Computer Interaction"", Université de Lodz",6,2,803,1197
+2023-24,2B,FITE_S9_I2NUM_PA_2425,PA10 - Industrie et Ingénierie Numériques,20,20,1,502
+2023-24,2B,FITE_MR_MAGIS_PC_PA_2_2425,(MR)  MAGIS (parcours Cycle de vie des polymères et composites),6,1,596,596
+2023-24,2B,FITE_MR_MAGIS_MF_PA_2_2425,(MR)  MAGIS (parcours Mise en forme des métaux et fabrication additive),5,1,646,646
+2023-24,2B,FITE_S9_QMASI_PA_2425,PA8 - Qualité et maintenance appliquées à la maitrise du fonctionnement des systèmes industriels,24,24,96,747
+2023-24,2B,FITE_MR_E2D2_LI_2_2425,(MR-LI) Energie Electrique et Développement Durable,4,2,658,778
+2023-24,2B,FITE_MR_EN_PA_2_2425,"(MR-PA-BR) Environnement naval (à Brest, Ecole Navale)",10,8,133,821
+2023-24,2B,FITE_MR_INAES_BO_2_2425,(MR-BO) Mécanique et Energétique - Ingénierie en aéronautique et espace,12,11,2,893
+2023-24,2B,FITE_MR_I2M_MMSP_ME_2_2425,"(MR-ME) Ingénierie mécanique et matériaux (mention Mécanique, materiaux, structures, procédés - MMSP)",13,2,129,894
+2023-24,2B,FITE_S9_MANAGIN_AN_2425,AN1 - Management des nouvelles technologies de la conception,7,8,351,951
+2023-24,2B,FITE_MR_MAGIS_ER_PA_2_2425,(MR)  MAGIS (parcours Endommagement et Rupture des matériaux et des structures ),8,3,541,978
+2023-24,2B,FITE_MR_SMI_LI_2_2425,(MR-LI) Sciences Mécaniques en Ingénierie,10,3,628,1010
+2023-24,2B,FITE_MR_MFFA_PA_2_2425,"(MR-PA) Mécanique des fluides, fondements et applications (parcours aérodynamique, aéroacoustique)",8,9,147,1031
+2023-24,2B,FITE_MR_IMCE_PA_2_2425,(MR-PA) Energétique et environnement (parcours Ingénierie des machines de conversion d'énergie),10,11,159,1042
+2023-24,2B,FITE_MR_ICI_DI_PA_2_2425,"(MR-PA) Innovation, Conception, Ingénierie (Parcours Design d'Interaction )",4,3,567,1066
+2023-24,2B,FITE_MR_KIMP_DM_PA_2_2425,(MR-PA) Knowledge Integration in Mechanical Production - KIMP (parcours Design and Manufacturing),7,4,14,1078
+2023-24,2B,FITE_S9_INAES_BO_2425,BO1 - Ingénierie en aéronautique et espace,32,33,26,1084
+2023-24,2B,FITE_S9_COMPLIS_PA_2425,PA2 - Développement de pièces composites et plastiques,24,24,54,1107
+2023-24,2B,FITE_MR_MAGIS_MPS_PA_2_2425,(MR)  MAGIS (parcours Machining Process and Simulation),9,5,75,1112
+2023-24,2B,FITE_S9_ENERGIES_AI_2425,AI3 - Enjeux énergétiques et ingénierie des systèmes bas carbone,12,26,32,1119
+2023-24,2B,FITE_MR_MTI3D_AN_2_2425,"(MR-AN) Management des Technologies Interactives 3D - parcours Ingénierie du virtuel et Innovation (réalité virtuelle, réalité augmentée, management de projet)",7,5,428,1121
+2023-24,2B,FITE_MR_ITED_BO_2_2425,(MR-BO) Mécanique et Energétique - Ingénierie des Transitions Environnementales et Durables,10,4,191,1135
+2023-24,2B,FITE_S9_DEVPRO_PA_2425,PA7 - Développement de produits,30,30,107,1141
+2023-24,2B,FITE_MR_CPSE_AI_2_2425,(MR-Ai) Cyber-Physical Systems Engineering,10,5,267,1145
+2023-24,2B,FITE_S9_UGV_CL_2425,CL3 - Usine du Futur 4.0 : du protoypage 3D à l'UGV (PROTeUS),15,15,259,1155
+2023-24,2B,FITE_S9_SISYF_PA_2425,PA5 - Simulation des systèmes fluides,21,24,70,1158
+2023-24,2B,FITE_3A_LOWTECH_CP_CH_2425,CH3 - LowTech et développement durable  en contrat de professionnalisation,10,2,946,1183
+2023-24,2B,FITE_MR_SAR_PA_2_2425,(MR-PA) Systèmes avancés et robotique,16,17,297,1189
+2023-24,2B,FITE_S9_PROVIR_PA_2425,PA1 - Prototypage virtuel,23,24,381,1192
+2023-24,2B,FITE_S9_IFMAT_PA_2425,PA6 - Ingénierie des fluides et des machines tournantes,15,25,37,1197
+2023-24,2B,FITE_S9_ITED_BO_2425,BO2 - Ingénierie des Transitions Environnementales et Durables,24,19,80,1202
+2023-24,2B,FITE_S9_ECOBS_CL_2425,CL4 - ECOBS : Eco-conception de Biens et de Services (Institut de Chambéry),15,11,788,1207
+2023-24,2B,FITE_S9_BOIS_CL_2425,CL1 - Bois : Une ressource locale pour la construction durable,14,13,67,1210
+2023-24,2B,FITE_S9_LOWTECH_CH_2425,CH3 - LowTech et développement durable,12,9,612,1217
+2023-24,2B,FITE_MR_ICI_IC_PA_2_2425,"(MR-PA) Innovation, Conception, Ingénierie (parcours Innovation-Conception)",6,5,272,1218
+2023-24,2B,FITE_S10_MECATR_PA_2425,PA3 - Mécatronique,24,20,8,1221
+2023-24,2B,FITE_S10_ISYBIO_PA_2425,"PA4 - Bio-ingénierie : Biomécanique, ergonomie et environnement professionnel",24,25,25,1231
+2023-24,2B,FITE_S9_IPI_AN_2425,AN2 - Ingénierie des procédés innovants,11,11,357,1232
+2023-24,2B,FITE_S10_MADMAN_PA_2425,PA12 - MADMAN : Ingénierie de la fabrication additive - conception et fabrication avancées,24,20,450,1233
+2023-24,2B,FITE_S9_INNUI_AI_2425,AI1 -INgénierie NUmérique (de produits et systèmes) pour l’Industrie du futur,17,25,181,1234
+2023-24,2B,FITE_S10_ENBACA_PA_2425,"PA13 - Energie bas carbone, environnement et système énergétique efficient",24,22,167,1237
+2023-24,2B,FITE_S9_2PG_ME_2425,ME2 - Pilotage de la Performance Globale,24,24,20,1240

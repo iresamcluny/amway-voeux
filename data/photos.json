@@ -1,0 +1,940 @@
+{
+  "Hochschule Mannheim": {
+    "img": "https://www.google.com/s2/favicons?domain=hs-mannheim.de&sz=128",
+    "alt": "Hochschule Mannheim",
+    "wiki": "https://fr.wikipedia.org/wiki/Hochschule_Mannheim",
+    "domain": "hs-mannheim.de",
+    "source": "logo"
+  },
+  "Institut de technologie de Karlsruhe": {
+    "img": "https://www.google.com/s2/favicons?domain=kit.edu&sz=128",
+    "alt": "Institut de technologie de Karlsruhe",
+    "wiki": "https://fr.wikipedia.org/wiki/Institut_de_technologie_de_Karlsruhe",
+    "domain": "kit.edu",
+    "source": "logo"
+  },
+  "Université RWTH Aachen University": {
+    "img": "https://www.google.com/s2/favicons?domain=rwth-aachen.de&sz=128",
+    "alt": "Université RWTH Aachen University",
+    "wiki": "https://fr.wikipedia.org/wiki/%C3%89cole_sup%C3%A9rieure_polytechnique_de_Rh%C3%A9nanie-Westphalie",
+    "domain": "rwth-aachen.de",
+    "source": "logo"
+  },
+  "Université technique de Dresde": {
+    "img": "https://www.google.com/s2/favicons?domain=tu-dresde.de&sz=128",
+    "alt": "Université technique de Dresde",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_technique_de_Dresde",
+    "domain": "tu-dresde.de",
+    "source": "logo"
+  },
+  "Instituto Tecnologico de Buenos Aires": {
+    "img": "https://www.google.com/s2/favicons?domain=itba.edu.ar&sz=128",
+    "alt": "Instituto Tecnologico de Buenos Aires",
+    "wiki": "https://en.wikipedia.org/wiki/Instituto_Tecnol%C3%B3gico_de_Buenos_Aires",
+    "domain": "itba.edu.ar",
+    "source": "logo"
+  },
+  "Université Austral": {
+    "img": "https://www.google.com/s2/favicons?domain=austral.edu.ar&sz=128",
+    "alt": "Université Austral",
+    "wiki": "",
+    "domain": "austral.edu.ar",
+    "source": "logo"
+  },
+  "Université Nationale de Cordoba": {
+    "img": "https://www.google.com/s2/favicons?domain=unc.edu.ar&sz=128",
+    "alt": "Université Nationale de Cordoba",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_nationale_de_C%C3%B3rdoba",
+    "domain": "unc.edu.ar",
+    "source": "logo"
+  },
+  "Université Nationale de Cuyo": {
+    "img": "https://www.google.com/s2/favicons?domain=uncuyo.edu.ar&sz=128",
+    "alt": "Université Nationale de Cuyo",
+    "wiki": "https://fr.wikipedia.org/wiki/Cuyo_(Argentine)",
+    "domain": "uncuyo.edu.ar",
+    "source": "logo"
+  },
+  "Université Nationale du Littoral": {
+    "img": "https://www.google.com/s2/favicons?domain=unl.edu.ar&sz=128",
+    "alt": "Université Nationale du Littoral",
+    "wiki": "",
+    "domain": "unl.edu.ar",
+    "source": "logo"
+  },
+  "Queensland University of Technology": {
+    "img": "https://upload.wikimedia.org/wikipedia/commons/1/17/QUT_KG_CtoA.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "alt": "Queensland University of Technology",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_de_technologie_du_Queensland",
+    "domain": "",
+    "source": "school"
+  },
+  "Université de Melbourne": {
+    "img": "https://www.google.com/s2/favicons?domain=unimelb.edu.au&sz=128",
+    "alt": "Université de Melbourne",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_de_Melbourne",
+    "domain": "unimelb.edu.au",
+    "source": "logo"
+  },
+  "Université de New South Wales": {
+    "img": "https://www.google.com/s2/favicons?domain=unsw.edu.au&sz=128",
+    "alt": "Université de New South Wales",
+    "wiki": "",
+    "domain": "unsw.edu.au",
+    "source": "logo"
+  },
+  "Université de Queensland": {
+    "img": "https://www.google.com/s2/favicons?domain=uq.edu.au&sz=128",
+    "alt": "Université de Queensland",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_du_Queensland",
+    "domain": "uq.edu.au",
+    "source": "logo"
+  },
+  "Institut militaire d'ingénierie": {
+    "img": "https://www.google.com/s2/favicons?domain=ime.eb.br&sz=128",
+    "alt": "Institut militaire d'ingénierie",
+    "wiki": "https://fr.wikipedia.org/wiki/Institut_militaire_d%27ing%C3%A9nierie",
+    "domain": "ime.eb.br",
+    "source": "logo"
+  },
+  "UNESP Sao Paulo": {
+    "img": "https://www.google.com/s2/favicons?domain=unesp.br&sz=128",
+    "alt": "UNESP Sao Paulo",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_de_S%C3%A3o_Paulo",
+    "domain": "unesp.br",
+    "source": "logo"
+  },
+  "UNICAMP": {
+    "img": "https://www.google.com/s2/favicons?domain=unicamp.br&sz=128",
+    "alt": "UNICAMP",
+    "wiki": "https://en.wikipedia.org/wiki/Hospital_das_Cl%C3%ADnicas_da_Unicamp",
+    "domain": "unicamp.br",
+    "source": "logo"
+  },
+  "Universidade Estácio Belém": {
+    "img": "https://www.google.com/s2/favicons?domain=portal.estacio.br&sz=128",
+    "alt": "Universidade Estácio Belém",
+    "wiki": "",
+    "domain": "portal.estacio.br",
+    "source": "logo"
+  },
+  "Universidade Federal de Minas Gerais": {
+    "img": "https://www.google.com/s2/favicons?domain=ufmg.br&sz=128",
+    "alt": "Universidade Federal de Minas Gerais",
+    "wiki": "",
+    "domain": "ufmg.br",
+    "source": "logo"
+  },
+  "Université de Brasilia": {
+    "img": "https://www.google.com/s2/favicons?domain=unb.br&sz=128",
+    "alt": "Université de Brasilia",
+    "wiki": "",
+    "domain": "unb.br",
+    "source": "logo"
+  },
+  "Université de Sao Paulo": {
+    "img": "https://www.google.com/s2/favicons?domain=poli.usp.br&sz=128",
+    "alt": "Université de Sao Paulo",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_de_S%C3%A3o_Paulo",
+    "domain": "poli.usp.br",
+    "source": "logo"
+  },
+  "Université Estaduale d'Amazonie": {
+    "img": "https://www.google.com/s2/favicons?domain=uea.edu.br&sz=128",
+    "alt": "Université Estaduale d'Amazonie",
+    "wiki": "",
+    "domain": "uea.edu.br",
+    "source": "logo"
+  },
+  "Université Fédérale de Bahia": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Bras%C3%A3o_da_UFBA.png/960px-Bras%C3%A3o_da_UFBA.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Université Fédérale de Bahia",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_f%C3%A9d%C3%A9rale_de_Bahia",
+    "domain": "",
+    "source": "school"
+  },
+  "Université Fédérale de Ceara": {
+    "img": "https://www.google.com/s2/favicons?domain=ufc.br&sz=128",
+    "alt": "Université Fédérale de Ceara",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_f%C3%A9d%C3%A9rale_du_Cear%C3%A1",
+    "domain": "ufc.br",
+    "source": "logo"
+  },
+  "Université Fédérale de Espirito Santo": {
+    "img": "https://www.google.com/s2/favicons?domain=ufes.br&sz=128",
+    "alt": "Université Fédérale de Espirito Santo",
+    "wiki": "",
+    "domain": "ufes.br",
+    "source": "logo"
+  },
+  "Université Fédérale de Itajuba": {
+    "img": "https://www.google.com/s2/favicons?domain=unifei.edu.br&sz=128",
+    "alt": "Université Fédérale de Itajuba",
+    "wiki": "",
+    "domain": "unifei.edu.br",
+    "source": "logo"
+  },
+  "Université Fédérale de Para": {
+    "img": "https://www.google.com/s2/favicons?domain=ufpa.br&sz=128",
+    "alt": "Université Fédérale de Para",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_f%C3%A9d%C3%A9rale_du_Par%C3%A1",
+    "domain": "ufpa.br",
+    "source": "logo"
+  },
+  "Université Fédérale de Pernambuco": {
+    "img": "https://www.google.com/s2/favicons?domain=ufpe.br&sz=128",
+    "alt": "Université Fédérale de Pernambuco",
+    "wiki": "",
+    "domain": "ufpe.br",
+    "source": "logo"
+  },
+  "Université Fédérale de Rio de Janeiro": {
+    "img": "https://www.google.com/s2/favicons?domain=poli.ufrj.br&sz=128",
+    "alt": "Université Fédérale de Rio de Janeiro",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_f%C3%A9d%C3%A9rale_de_Rio_de_Janeiro",
+    "domain": "poli.ufrj.br",
+    "source": "logo"
+  },
+  "Université Fédérale Rio Grande do Norte": {
+    "img": "https://www.google.com/s2/favicons?domain=ufrn.br&sz=128",
+    "alt": "Université Fédérale Rio Grande do Norte",
+    "wiki": "",
+    "domain": "ufrn.br",
+    "source": "logo"
+  },
+  "Ecole de Technologie Supérieure Montréal": {
+    "img": "https://www.google.com/s2/favicons?domain=etsmtl.com&sz=128",
+    "alt": "Ecole de Technologie Supérieure Montréal",
+    "wiki": "https://fr.wikipedia.org/wiki/%C3%89cole_de_technologie_sup%C3%A9rieure",
+    "domain": "etsmtl.com",
+    "source": "logo"
+  },
+  "Ecole Polytechnique de Montréal": {
+    "img": "https://www.google.com/s2/favicons?domain=polymtl.ca&sz=128",
+    "alt": "Ecole Polytechnique de Montréal",
+    "wiki": "https://fr.wikipedia.org/wiki/Polytechnique_Montr%C3%A9al",
+    "domain": "polymtl.ca",
+    "source": "logo"
+  },
+  "Université de Laval-Alérion": {
+    "img": "https://www.google.com/s2/favicons?domain=www2.ulaval.ca&sz=128",
+    "alt": "Université de Laval-Alérion",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_Laval",
+    "domain": "www2.ulaval.ca",
+    "source": "logo"
+  },
+  "Université de Sherbrooke": {
+    "img": "https://www.google.com/s2/favicons?domain=usherbrooke.ca&sz=128",
+    "alt": "Université de Sherbrooke",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_de_Sherbrooke",
+    "domain": "usherbrooke.ca",
+    "source": "logo"
+  },
+  "Université de Toronto": {
+    "img": "",
+    "alt": "Université de Toronto",
+    "wiki": "",
+    "domain": "",
+    "source": "wiki"
+  },
+  "Université du Québec à Rimouski": {
+    "img": "https://www.google.com/s2/favicons?domain=uqar.ca&sz=128",
+    "alt": "Université du Québec à Rimouski",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_du_Qu%C3%A9bec_%C3%A0_Rimouski",
+    "domain": "uqar.ca",
+    "source": "logo"
+  },
+  "Université du Québec à Rimouski, site Lévis": {
+    "img": "https://www.google.com/s2/favicons?domain=uqar.ca&sz=128",
+    "alt": "Université du Québec à Rimouski, site Lévis",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_du_Qu%C3%A9bec_%C3%A0_Rimouski_-_Campus_de_L%C3%A9vis",
+    "domain": "uqar.ca",
+    "source": "logo"
+  },
+  "Pontificia Universidad Católica de Valparaiso": {
+    "img": "",
+    "alt": "Pontificia Universidad Católica de Valparaiso",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_pontificale_catholique_de_Valpara%C3%ADso",
+    "domain": "",
+    "source": "wiki"
+  },
+  "Institut de technologie de Harbin": {
+    "img": "https://www.google.com/s2/favicons?domain=hit.edu.cn&sz=128",
+    "alt": "Institut de technologie de Harbin",
+    "wiki": "https://fr.wikipedia.org/wiki/Institut_de_technologie_de_Harbin",
+    "domain": "hit.edu.cn",
+    "source": "logo"
+  },
+  "Nanjing University of Aeronautics and Astronautics": {
+    "img": "https://www.google.com/s2/favicons?domain=iao.nuaa.edu.cn&sz=128",
+    "alt": "Nanjing University of Aeronautics and Astronautics",
+    "wiki": "https://en.wikipedia.org/wiki/Nanjing_University_of_Aeronautics_and_Astronautics",
+    "domain": "iao.nuaa.edu.cn",
+    "source": "logo"
+  },
+  "Université Beihang": {
+    "img": "",
+    "alt": "Université Beihang",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_Beihang",
+    "domain": "",
+    "source": "wiki"
+  },
+  "Université de Chongqing": {
+    "img": "https://www.google.com/s2/favicons?domain=english.cqu.edu.cn&sz=128",
+    "alt": "Université de Chongqing",
+    "wiki": "",
+    "domain": "english.cqu.edu.cn",
+    "source": "logo"
+  },
+  "Université Shanghai JiaoTong": {
+    "img": "https://www.google.com/s2/favicons?domain=sjtu.edu.cn&sz=128",
+    "alt": "Université Shanghai JiaoTong",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_Jiao-tong_de_Shanghai",
+    "domain": "sjtu.edu.cn",
+    "source": "logo"
+  },
+  "Université Tongji": {
+    "img": "https://www.google.com/s2/favicons?domain=tongji.edu.cn&sz=128",
+    "alt": "Université Tongji",
+    "wiki": "",
+    "domain": "tongji.edu.cn",
+    "source": "logo"
+  },
+  "Université Xi'an Jiaotong": {
+    "img": "https://www.google.com/s2/favicons?domain=xjtu.edu.cn&sz=128",
+    "alt": "Université Xi'an Jiaotong",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_Jiaotong_de_Xi%27an",
+    "domain": "xjtu.edu.cn",
+    "source": "logo"
+  },
+  "Ecole d'Ingénieurs d'Antioquia (EIA)": {
+    "img": "https://www.google.com/s2/favicons?domain=eia.edu.co&sz=128",
+    "alt": "Ecole d'Ingénieurs d'Antioquia (EIA)",
+    "wiki": "https://es.wikipedia.org/wiki/Universidad_EIA",
+    "domain": "eia.edu.co",
+    "source": "logo"
+  },
+  "Université Del Norte": {
+    "img": "https://www.google.com/s2/favicons?domain=uninorte.edu.co&sz=128",
+    "alt": "Université Del Norte",
+    "wiki": "",
+    "domain": "uninorte.edu.co",
+    "source": "logo"
+  },
+  "Université de Los Andes-UNIANDES": {
+    "img": "https://www.google.com/s2/favicons?domain=uniandes.edu.co&sz=128",
+    "alt": "Université de Los Andes-UNIANDES",
+    "wiki": "",
+    "domain": "uniandes.edu.co",
+    "source": "logo"
+  },
+  "Université EAFIT": {
+    "img": "https://www.google.com/s2/favicons?domain=eafit.edu.co&sz=128",
+    "alt": "Université EAFIT",
+    "wiki": "",
+    "domain": "eafit.edu.co",
+    "source": "logo"
+  },
+  "Université El Bosque": {
+    "img": "https://www.google.com/s2/favicons?domain=uelbosque.edu.co&sz=128",
+    "alt": "Université El Bosque",
+    "wiki": "https://en.wikipedia.org/wiki/El_Bosque_University",
+    "domain": "uelbosque.edu.co",
+    "source": "logo"
+  },
+  "Université Libre de Colombie": {
+    "img": "https://www.google.com/s2/favicons?domain=unilibre.edu.co&sz=128",
+    "alt": "Université Libre de Colombie",
+    "wiki": "https://en.wikipedia.org/wiki/Free_University_of_Colombia",
+    "domain": "unilibre.edu.co",
+    "source": "logo"
+  },
+  "Université Nationale de Colombie": {
+    "img": "https://www.google.com/s2/favicons?domain=unal.edu.co&sz=128",
+    "alt": "Université Nationale de Colombie",
+    "wiki": "",
+    "domain": "unal.edu.co",
+    "source": "logo"
+  },
+  "Université Pontificia Bolivariana Bucaramanga": {
+    "img": "https://www.google.com/s2/favicons?domain=upb.edu.co&sz=128",
+    "alt": "Université Pontificia Bolivariana Bucaramanga",
+    "wiki": "https://fr.wikipedia.org/wiki/Bucaramanga",
+    "domain": "upb.edu.co",
+    "source": "logo"
+  },
+  "Université Pontificia Javeriana": {
+    "img": "https://www.google.com/s2/favicons?domain=javeriana.edu.co&sz=128",
+    "alt": "Université Pontificia Javeriana",
+    "wiki": "",
+    "domain": "javeriana.edu.co",
+    "source": "logo"
+  },
+  "Université technologique de Pereira": {
+    "img": "https://www.google.com/s2/favicons?domain=utp.edu.co&sz=128",
+    "alt": "Université technologique de Pereira",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_technologique_de_Pereira",
+    "domain": "utp.edu.co",
+    "source": "logo"
+  },
+  "KAIST": {
+    "img": "https://www.google.com/s2/favicons?domain=kaist.edu&sz=128",
+    "alt": "KAIST",
+    "wiki": "https://en.wikipedia.org/wiki/KAIST",
+    "domain": "kaist.edu",
+    "source": "logo"
+  },
+  "ESCOLA TÈCNICA SUPERIOR D'ENGINYERIA INDUSTRIAL DE BARCELONA": {
+    "img": "https://www.google.com/s2/favicons?domain=etseib.upc.edu&sz=128",
+    "alt": "ESCOLA TÈCNICA SUPERIOR D'ENGINYERIA INDUSTRIAL DE BARCELONA",
+    "wiki": "https://fr.wikipedia.org/wiki/Escola_T%C3%A8cnica_Superior_d%27Enginyeria_Industrial_de_Barcelona",
+    "domain": "etseib.upc.edu",
+    "source": "logo"
+  },
+  "Université Carlos III": {
+    "img": "https://www.google.com/s2/favicons?domain=uc3m.es&sz=128",
+    "alt": "Université Carlos III",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_Charles-III_de_Madrid",
+    "domain": "uc3m.es",
+    "source": "logo"
+  },
+  "Université de Valladolid/ETSII": {
+    "img": "https://www.google.com/s2/favicons?domain=uva.es&sz=128",
+    "alt": "Université de Valladolid/ETSII",
+    "wiki": "",
+    "domain": "uva.es",
+    "source": "logo"
+  },
+  "Université du Pays Basque/ETSI": {
+    "img": "https://www.google.com/s2/favicons?domain=ehu.eus&sz=128",
+    "alt": "Université du Pays Basque/ETSI",
+    "wiki": "",
+    "domain": "ehu.eus",
+    "source": "logo"
+  },
+  "Université Polytechnique de Madrid/ETSII": {
+    "img": "https://www.google.com/s2/favicons?domain=upm.es&sz=128",
+    "alt": "Université Polytechnique de Madrid/ETSII",
+    "wiki": "",
+    "domain": "upm.es",
+    "source": "logo"
+  },
+  "Université polytechnique de Valence/ETSII": {
+    "img": "https://www.google.com/s2/favicons?domain=etsii.upv.es&sz=128",
+    "alt": "Université polytechnique de Valence/ETSII",
+    "wiki": "",
+    "domain": "etsii.upv.es",
+    "source": "logo"
+  },
+  "Georgia Tech Lorraine et Atlanta": {
+    "img": "https://www.google.com/s2/favicons?domain=georgiatech-metz.fr&sz=128",
+    "alt": "Georgia Tech Lorraine et Atlanta",
+    "wiki": "https://fr.wikipedia.org/wiki/Georgia_Tech_Europe",
+    "domain": "georgiatech-metz.fr",
+    "source": "logo"
+  },
+  "Universités américaines": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Harvard_Yard_North_Chapel.jpg/960px-Harvard_Yard_North_Chapel.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Universités américaines",
+    "wiki": "https://fr.wikipedia.org/wiki/Liste_des_universit%C3%A9s_aux_%C3%89tats-Unis",
+    "domain": "",
+    "source": "school"
+  },
+  "Université Texas A&M": {
+    "img": "https://www.google.com/s2/favicons?domain=tamu.edu&sz=128",
+    "alt": "Université Texas A&M",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_du_Texas",
+    "domain": "tamu.edu",
+    "source": "logo"
+  },
+  "Agro - ParisTech": {
+    "img": "https://www.google.com/s2/favicons?domain=agroparistech.fr&sz=128",
+    "alt": "Agro - ParisTech",
+    "wiki": "https://fr.wikipedia.org/wiki/AgroParisTech",
+    "domain": "agroparistech.fr",
+    "source": "logo"
+  },
+  "Campus d'Aix-en-Provence": {
+    "img": "https://www.google.com/s2/favicons?domain=artsetmetiers.fr&sz=128",
+    "alt": "Campus d'Aix-en-Provence",
+    "wiki": "https://en.wikipedia.org/wiki/Aix-en-Provence",
+    "domain": "artsetmetiers.fr",
+    "source": "logo"
+  },
+  "Campus d'Angers": {
+    "img": "https://www.google.com/s2/favicons?domain=artsetmetiers.fr&sz=128",
+    "alt": "Campus d'Angers",
+    "wiki": "https://en.wikipedia.org/wiki/University_of_Angers",
+    "domain": "artsetmetiers.fr",
+    "source": "logo"
+  },
+  "Campus de Bordeaux": {
+    "img": "https://www.google.com/s2/favicons?domain=artsetmetiers.fr&sz=128",
+    "alt": "Campus de Bordeaux",
+    "wiki": "https://en.wikipedia.org/wiki/University_of_Bordeaux",
+    "domain": "artsetmetiers.fr",
+    "source": "logo"
+  },
+  "Campus de Châlons-en-Champagne": {
+    "img": "https://www.google.com/s2/favicons?domain=artsetmetiers.fr&sz=128",
+    "alt": "Campus de Châlons-en-Champagne",
+    "wiki": "https://fr.wikipedia.org/wiki/Ch%C3%A2lons-en-Champagne",
+    "domain": "artsetmetiers.fr",
+    "source": "logo"
+  },
+  "Campus de Cluny": {
+    "img": "https://www.google.com/s2/favicons?domain=artsetmetiers.fr&sz=128",
+    "alt": "Campus de Cluny",
+    "wiki": "https://fr.wikipedia.org/wiki/Abbaye_de_Cluny",
+    "domain": "artsetmetiers.fr",
+    "source": "logo"
+  },
+  "Campus de Lille": {
+    "img": "https://www.google.com/s2/favicons?domain=artsetmetiers.fr&sz=128",
+    "alt": "Campus de Lille",
+    "wiki": "https://en.wikipedia.org/wiki/Lille_University_of_Science_and_Technology",
+    "domain": "artsetmetiers.fr",
+    "source": "logo"
+  },
+  "Campus de Metz": {
+    "img": "https://www.google.com/s2/favicons?domain=artsetmetiers.fr&sz=128",
+    "alt": "Campus de Metz",
+    "wiki": "https://en.wikipedia.org/wiki/Metz",
+    "domain": "artsetmetiers.fr",
+    "source": "logo"
+  },
+  "Campus de Paris": {
+    "img": "https://www.google.com/s2/favicons?domain=artsetmetiers.fr&sz=128",
+    "alt": "Campus de Paris",
+    "wiki": "https://en.wikipedia.org/wiki/Paris-Saclay_University",
+    "domain": "artsetmetiers.fr",
+    "source": "logo"
+  },
+  "CentraleSupélec": {
+    "img": "https://www.google.com/s2/favicons?domain=centralesupelec.fr&sz=128",
+    "alt": "CentraleSupélec",
+    "wiki": "https://fr.wikipedia.org/wiki/CentraleSup%C3%A9lec",
+    "domain": "centralesupelec.fr",
+    "source": "logo"
+  },
+  "Ecole nationale supérieure de mécanique et d'aérotechnique": {
+    "img": "https://www.google.com/s2/favicons?domain=ensma.fr&sz=128",
+    "alt": "Ecole nationale supérieure de mécanique et d'aérotechnique",
+    "wiki": "https://fr.wikipedia.org/wiki/%C3%89cole_nationale_sup%C3%A9rieure_de_m%C3%A9canique_et_d'a%C3%A9rotechnique",
+    "domain": "ensma.fr",
+    "source": "logo"
+  },
+  "Ecole Nationale Supérieure de Mécanique Microtechniques - SUPMICROTECH": {
+    "img": "https://www.google.com/s2/favicons?domain=ens2m.fr&sz=128",
+    "alt": "Ecole Nationale Supérieure de Mécanique Microtechniques - SUPMICROTECH",
+    "wiki": "https://fr.wikipedia.org/wiki/%C3%89cole_nationale_sup%C3%A9rieure_de_m%C3%A9canique_et_des_microtechniques",
+    "domain": "ens2m.fr",
+    "source": "logo"
+  },
+  "Ecole Navale Brest": {
+    "img": "https://www.google.com/s2/favicons?domain=ecole-navale.fr&sz=128",
+    "alt": "Ecole Navale Brest",
+    "wiki": "https://fr.wikipedia.org/wiki/%C3%89cole_navale",
+    "domain": "ecole-navale.fr",
+    "source": "logo"
+  },
+  "Ecole Supérieure du Soudage et de ses Applications (ESSA)": {
+    "img": "https://www.google.com/s2/favicons?domain=essa-isgroupe.com&sz=128",
+    "alt": "Ecole Supérieure du Soudage et de ses Applications (ESSA)",
+    "wiki": "https://fr.wikipedia.org/wiki/%C3%89cole_sup%C3%A9rieure_du_soudage_et_de_ses_applications",
+    "domain": "essa-isgroupe.com",
+    "source": "logo"
+  },
+  "ENAC": {
+    "img": "https://www.google.com/s2/favicons?domain=enac.fr&sz=128",
+    "alt": "ENAC",
+    "wiki": "https://fr.wikipedia.org/wiki/%C3%89cole_nationale_de_l%27aviation_civile",
+    "domain": "enac.fr",
+    "source": "logo"
+  },
+  "ENSAM": {
+    "img": "https://www.google.com/s2/favicons?domain=artsetmetiers.fr&sz=128",
+    "alt": "ENSAM",
+    "wiki": "https://fr.wikipedia.org/wiki/%C3%89cole_nationale_sup%C3%A9rieure_d'arts_et_m%C3%A9tiers",
+    "domain": "artsetmetiers.fr",
+    "source": "logo"
+  },
+  "ENSAM Angers (Laval)": {
+    "img": "https://www.google.com/s2/favicons?domain=artsetmetiers.fr&sz=128",
+    "alt": "ENSAM Angers (Laval)",
+    "wiki": "https://fr.wikipedia.org/wiki/Angers",
+    "domain": "artsetmetiers.fr",
+    "source": "logo"
+  },
+  "ESTP": {
+    "img": "https://www.google.com/s2/favicons?domain=estp.fr&sz=128",
+    "alt": "ESTP",
+    "wiki": "https://fr.wikipedia.org/wiki/ESTP",
+    "domain": "estp.fr",
+    "source": "logo"
+  },
+  "IAE Aix en Provence": {
+    "img": "https://www.google.com/s2/favicons?domain=iae-aix.com&sz=128",
+    "alt": "IAE Aix en Provence",
+    "wiki": "https://fr.wikipedia.org/wiki/Institut_d'administration_des_entreprises_d'Aix-en-Provence",
+    "domain": "iae-aix.com",
+    "source": "logo"
+  },
+  "IFP School": {
+    "img": "https://www.google.com/s2/favicons?domain=ifp-school.com&sz=128",
+    "alt": "IFP School",
+    "wiki": "https://fr.wikipedia.org/wiki/%C3%89cole_nationale_sup%C3%A9rieure_du_p%C3%A9trole_et_des_moteurs",
+    "domain": "ifp-school.com",
+    "source": "logo"
+  },
+  "Institut de Chalon-sur-Saône": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Chalon-sur-Sa%C3%B4ne_-_Quai_Gambetta_-_2.jpg/960px-Chalon-sur-Sa%C3%B4ne_-_Quai_Gambetta_-_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Institut de Chalon-sur-Saône",
+    "wiki": "https://fr.wikipedia.org/wiki/Chalon-sur-Sa%C3%B4ne",
+    "domain": "",
+    "source": "school"
+  },
+  "Institut de Chambéry": {
+    "img": "https://www.google.com/s2/favicons?domain=ensam.eu&sz=128",
+    "alt": "Institut de Chambéry",
+    "wiki": "https://fr.wikipedia.org/wiki/Chamb%C3%A9ry",
+    "domain": "ensam.eu",
+    "source": "logo"
+  },
+  "INSTN (Saclay, Cadarache, Cherbourg)": {
+    "img": "https://www.google.com/s2/favicons?domain=instn.cea.fr&sz=128",
+    "alt": "INSTN (Saclay, Cadarache, Cherbourg)",
+    "wiki": "https://fr.wikipedia.org/wiki/Institut_national_des_sciences_et_techniques_nucl%C3%A9aires",
+    "domain": "instn.cea.fr",
+    "source": "logo"
+  },
+  "SUPELEC (Rennes, Gif, Metz)": {
+    "img": "https://www.google.com/s2/favicons?domain=centralesupelec.fr&sz=128",
+    "alt": "SUPELEC (Rennes, Gif, Metz)",
+    "wiki": "https://fr.wikipedia.org/wiki/CentraleSup%C3%A9lec",
+    "domain": "centralesupelec.fr",
+    "source": "logo"
+  },
+  "National Technical University of Athens": {
+    "img": "https://www.google.com/s2/favicons?domain=ntua.gr&sz=128",
+    "alt": "National Technical University of Athens",
+    "wiki": "https://en.wikipedia.org/wiki/National_and_Kapodistrian_University_of_Athens",
+    "domain": "ntua.gr",
+    "source": "logo"
+  },
+  "Budapest University of Technology and Economics": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/BME_K_building.png/330px-BME_K_building.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Budapest University of Technology and Economics",
+    "wiki": "https://en.wikipedia.org/wiki/Budapest_University_of_Technology_and_Economics",
+    "domain": "",
+    "source": "school"
+  },
+  "Institut indien de technologie de Kanpur": {
+    "img": "https://www.google.com/s2/favicons?domain=iitk.ac.in&sz=128",
+    "alt": "Institut indien de technologie de Kanpur",
+    "wiki": "https://fr.wikipedia.org/wiki/Institut_indien_de_technologie_de_Kanpur",
+    "domain": "iitk.ac.in",
+    "source": "logo"
+  },
+  "Politecnico di Bari": {
+    "img": "https://www.google.com/s2/favicons?domain=poliba.it&sz=128",
+    "alt": "Politecnico di Bari",
+    "wiki": "https://fr.wikipedia.org/wiki/%C3%89cole_polytechnique_de_Bari",
+    "domain": "poliba.it",
+    "source": "logo"
+  },
+  "Politecnico di Milano": {
+    "img": "https://www.google.com/s2/favicons?domain=polimi.it&sz=128",
+    "alt": "Politecnico di Milano",
+    "wiki": "https://fr.wikipedia.org/wiki/%C3%89cole_polytechnique_de_Milan",
+    "domain": "polimi.it",
+    "source": "logo"
+  },
+  "Politecnico di Torino": {
+    "img": "https://www.google.com/s2/favicons?domain=polito.it&sz=128",
+    "alt": "Politecnico di Torino",
+    "wiki": "https://fr.wikipedia.org/wiki/%C3%89cole_polytechnique_de_Turin",
+    "domain": "polito.it",
+    "source": "logo"
+  },
+  "Université de Naples Frederic II": {
+    "img": "https://www.google.com/s2/favicons?domain=unina.it&sz=128",
+    "alt": "Université de Naples Frederic II",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_de_Naples_-_Fr%C3%A9d%C3%A9ric-II",
+    "domain": "unina.it",
+    "source": "logo"
+  },
+  "Université de Pise": {
+    "img": "https://www.google.com/s2/favicons?domain=unipi.it&sz=128",
+    "alt": "Université de Pise",
+    "wiki": "",
+    "domain": "unipi.it",
+    "source": "logo"
+  },
+  "Université du Salento": {
+    "img": "https://www.google.com/s2/favicons?domain=unisalento.it&sz=128",
+    "alt": "Université du Salento",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_du_Salento",
+    "domain": "unisalento.it",
+    "source": "logo"
+  },
+  "Doshisha University": {
+    "img": "https://www.google.com/s2/favicons?domain=doshisha.ac.jp&sz=128",
+    "alt": "Doshisha University",
+    "wiki": "https://en.wikipedia.org/wiki/Doshisha_University",
+    "domain": "doshisha.ac.jp",
+    "source": "logo"
+  },
+  "Institute of Science Tokyo": {
+    "img": "https://www.google.com/s2/favicons?domain=titech.ac.jp&sz=128",
+    "alt": "Institute of Science Tokyo",
+    "wiki": "https://en.wikipedia.org/wiki/Institute_of_Science_Tokyo",
+    "domain": "titech.ac.jp",
+    "source": "logo"
+  },
+  "Université MIE": {
+    "img": "https://www.google.com/s2/favicons?domain=mie-u.ac.jp&sz=128",
+    "alt": "Université MIE",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_de_Mie",
+    "domain": "mie-u.ac.jp",
+    "source": "logo"
+  },
+  "Universiti Teknologi Petronas": {
+    "img": "https://www.google.com/s2/favicons?domain=utp.edu.my&sz=128",
+    "alt": "Universiti Teknologi Petronas",
+    "wiki": "",
+    "domain": "utp.edu.my",
+    "source": "logo"
+  },
+  "Campus de Rabat": {
+    "img": "https://www.google.com/s2/favicons?domain=artsetmetiers.ma&sz=128",
+    "alt": "Campus de Rabat",
+    "wiki": "https://en.wikipedia.org/wiki/Rabat",
+    "domain": "artsetmetiers.ma",
+    "source": "logo"
+  },
+  "ENSAM Casablanca": {
+    "img": "https://www.google.com/s2/favicons?domain=ensam-casa.ma&sz=128",
+    "alt": "ENSAM Casablanca",
+    "wiki": "",
+    "domain": "ensam-casa.ma",
+    "source": "logo"
+  },
+  "ENSAM Meknès": {
+    "img": "https://www.google.com/s2/favicons?domain=ensam-umi.ac.ma&sz=128",
+    "alt": "ENSAM Meknès",
+    "wiki": "https://fr.wikipedia.org/wiki/%C3%89cole_nationale_sup%C3%A9rieure_d'arts_et_m%C3%A9tiers-Mekn%C3%A8s",
+    "domain": "ensam-umi.ac.ma",
+    "source": "logo"
+  },
+  "(TEC) Instituto Tecnologico y de Estudios Superiores de Monterrey": {
+    "img": "https://www.google.com/s2/favicons?domain=itesm.mx&sz=128",
+    "alt": "(TEC) Instituto Tecnologico y de Estudios Superiores de Monterrey",
+    "wiki": "https://en.wikipedia.org/wiki/Tecnol%C3%B3gico_de_Monterrey,_Campus_Santa_Fe",
+    "domain": "itesm.mx",
+    "source": "logo"
+  },
+  "Université Autonome de Yucatan": {
+    "img": "https://www.google.com/s2/favicons?domain=uady.mx&sz=128",
+    "alt": "Université Autonome de Yucatan",
+    "wiki": "https://fr.wikipedia.org/wiki/Facult%C3%A9_de_chimie_de_l%27universit%C3%A9_nationale_autonome_du_Mexique",
+    "domain": "uady.mx",
+    "source": "logo"
+  },
+  "Université Ibero-americana": {
+    "img": "https://www.google.com/s2/favicons?domain=uia.mx&sz=128",
+    "alt": "Université Ibero-americana",
+    "wiki": "",
+    "domain": "uia.mx",
+    "source": "logo"
+  },
+  "NTNU": {
+    "img": "https://www.google.com/s2/favicons?domain=ntnu.no&sz=128",
+    "alt": "NTNU",
+    "wiki": "https://en.wikipedia.org/wiki/NTNU_University_Museum",
+    "domain": "ntnu.no",
+    "source": "logo"
+  },
+  "Université d'Auckland": {
+    "img": "https://www.google.com/s2/favicons?domain=auckland.ac.nz&sz=128",
+    "alt": "Université d'Auckland",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_d%27Auckland",
+    "domain": "auckland.ac.nz",
+    "source": "logo"
+  },
+  "Université tecnologique de Panama": {
+    "img": "https://www.google.com/s2/favicons?domain=utp.ac.pa&sz=128",
+    "alt": "Université tecnologique de Panama",
+    "wiki": "https://en.wikipedia.org/wiki/Technological_University_of_Panama",
+    "domain": "utp.ac.pa",
+    "source": "logo"
+  },
+  "Université de Lodz": {
+    "img": "https://www.google.com/s2/favicons?domain=ife.p.lodz.pl&sz=128",
+    "alt": "Université de Lodz",
+    "wiki": "",
+    "domain": "ife.p.lodz.pl",
+    "source": "logo"
+  },
+  "Université de technologie de Brno": {
+    "img": "https://www.google.com/s2/favicons?domain=fme.vutbr.cz&sz=128",
+    "alt": "Université de technologie de Brno",
+    "wiki": "https://en.wikipedia.org/wiki/Brno_University_of_Technology",
+    "domain": "fme.vutbr.cz",
+    "source": "logo"
+  },
+  "Université polytechnique de Bucarest": {
+    "img": "https://www.google.com/s2/favicons?domain=upb.ro&sz=128",
+    "alt": "Université polytechnique de Bucarest",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_Politehnica_de_Bucarest",
+    "domain": "upb.ro",
+    "source": "logo"
+  },
+  "Imperial College": {
+    "img": "https://www.google.com/s2/favicons?domain=imperial.ac.uk&sz=128",
+    "alt": "Imperial College",
+    "wiki": "https://fr.wikipedia.org/wiki/Imperial_College_London",
+    "domain": "imperial.ac.uk",
+    "source": "logo"
+  },
+  "Université de Bristol": {
+    "img": "https://www.google.com/s2/favicons?domain=bris.ac.uk&sz=128",
+    "alt": "Université de Bristol",
+    "wiki": "",
+    "domain": "bris.ac.uk",
+    "source": "logo"
+  },
+  "Université de Cardiff": {
+    "img": "https://www.google.com/s2/favicons?domain=cardiff.ac.uk&sz=128",
+    "alt": "Université de Cardiff",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_de_Cardiff",
+    "domain": "cardiff.ac.uk",
+    "source": "logo"
+  },
+  "Université de Cranfield": {
+    "img": "https://www.google.com/s2/favicons?domain=cranfield.ac.uk&sz=128",
+    "alt": "Université de Cranfield",
+    "wiki": "",
+    "domain": "cranfield.ac.uk",
+    "source": "logo"
+  },
+  "Université de Heriot-Watt": {
+    "img": "https://www.google.com/s2/favicons?domain=hw.ac.uk&sz=128",
+    "alt": "Université de Heriot-Watt",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_Heriot-Watt",
+    "domain": "hw.ac.uk",
+    "source": "logo"
+  },
+  "Université de Heriot-Watt, site Orcades": {
+    "img": "https://www.google.com/s2/favicons?domain=hw.ac.uk&sz=128",
+    "alt": "Université de Heriot-Watt, site Orcades",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_Heriot-Watt",
+    "domain": "hw.ac.uk",
+    "source": "logo"
+  },
+  "Université de Lancaster": {
+    "img": "https://www.google.com/s2/favicons?domain=lancs.ac.uk&sz=128",
+    "alt": "Université de Lancaster",
+    "wiki": "",
+    "domain": "lancs.ac.uk",
+    "source": "logo"
+  },
+  "Université de Loughborough": {
+    "img": "https://www.google.com/s2/favicons?domain=lboro.ac.uk&sz=128",
+    "alt": "Université de Loughborough",
+    "wiki": "",
+    "domain": "lboro.ac.uk",
+    "source": "logo"
+  },
+  "Université de Southampton": {
+    "img": "https://www.google.com/s2/favicons?domain=southampton.ac.uk&sz=128",
+    "alt": "Université de Southampton",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_de_Southampton",
+    "domain": "southampton.ac.uk",
+    "source": "logo"
+  },
+  "Université de Strathclyde": {
+    "img": "https://www.google.com/s2/favicons?domain=strath.ac.uk&sz=128",
+    "alt": "Université de Strathclyde",
+    "wiki": "",
+    "domain": "strath.ac.uk",
+    "source": "logo"
+  },
+  "Linkoping Institute of Technology": {
+    "img": "https://www.google.com/s2/favicons?domain=liu.se&sz=128",
+    "alt": "Linkoping Institute of Technology",
+    "wiki": "https://en.wikipedia.org/wiki/Link%C3%B6ping_University",
+    "domain": "liu.se",
+    "source": "logo"
+  },
+  "Royal Institute of Technology (KTH)": {
+    "img": "https://www.google.com/s2/favicons?domain=kth.se&sz=128",
+    "alt": "Royal Institute of Technology (KTH)",
+    "wiki": "https://en.wikipedia.org/wiki/KTH_Royal_Institute_of_Technology",
+    "domain": "kth.se",
+    "source": "logo"
+  },
+  "Royal Institute of Technology/SCI (KTH)": {
+    "img": "https://www.google.com/s2/favicons?domain=kth.se&sz=128",
+    "alt": "Royal Institute of Technology/SCI (KTH)",
+    "wiki": "https://en.wikipedia.org/wiki/KTH_Royal_Institute_of_Technology",
+    "domain": "kth.se",
+    "source": "logo"
+  },
+  "Université de Lund": {
+    "img": "https://www.google.com/s2/favicons?domain=lunduniversity.lu.se&sz=128",
+    "alt": "Université de Lund",
+    "wiki": "https://fr.wikipedia.org/wiki/Lund_(Su%C3%A8de)",
+    "domain": "lunduniversity.lu.se",
+    "source": "logo"
+  },
+  "West University": {
+    "img": "https://www.google.com/s2/favicons?domain=hv.se&sz=128",
+    "alt": "West University",
+    "wiki": "https://en.wikipedia.org/wiki/University_West",
+    "domain": "hv.se",
+    "source": "logo"
+  },
+  "Ecole Nationale d'Ingénieurs de Tunis": {
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Ensit%2C_cour_01%2C_Tunis_2024.jpg/960px-Ensit%2C_cour_01%2C_Tunis_2024.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "alt": "Ecole Nationale d'Ingénieurs de Tunis",
+    "wiki": "https://fr.wikipedia.org/wiki/%C3%89cole_nationale_sup%C3%A9rieure_d%27ing%C3%A9nieurs_de_Tunis",
+    "domain": "",
+    "source": "school"
+  },
+  "UT Istanbul": {
+    "img": "https://www.google.com/s2/favicons?domain=itu.edu.tr&sz=128",
+    "alt": "UT Istanbul",
+    "wiki": "https://fr.wikipedia.org/wiki/Universit%C3%A9_technique_d'Istanbul",
+    "domain": "itu.edu.tr",
+    "source": "logo"
+  },
+  "ENSAM  Casablanca": {
+    "img": "https://www.google.com/s2/favicons?domain=artsetmetiers.fr&sz=128",
+    "alt": "ENSAM Casablanca",
+    "wiki": "",
+    "domain": "artsetmetiers.fr",
+    "source": "logo"
+  },
+  "HU Ankara": {
+    "img": "https://www.google.com/s2/favicons?domain=hacettepe.edu.tr&sz=128",
+    "alt": "Hacettepe University",
+    "wiki": "https://en.wikipedia.org/wiki/Hacettepe_University",
+    "domain": "hacettepe.edu.tr",
+    "source": "logo"
+  },
+  "Université Catholique de Rio": {
+    "img": "https://www.google.com/s2/favicons?domain=puc-rio.br&sz=128",
+    "alt": "Pontifical Catholic University of Rio de Janeiro",
+    "wiki": "https://en.wikipedia.org/wiki/Pontifical_Catholic_University_of_Rio_de_Janeiro",
+    "domain": "puc-rio.br",
+    "source": "logo"
+  },
+  "Université Fédérale de Sao Carlos": {
+    "img": "https://www.google.com/s2/favicons?domain=ufscar.br&sz=128",
+    "alt": "Federal University of São Carlos",
+    "wiki": "https://en.wikipedia.org/wiki/Federal_University_of_S%C3%A3o_Carlos",
+    "domain": "ufscar.br",
+    "source": "logo"
+  }
+}

@@ -1,0 +1,818 @@
+{
+  "(TEC) Instituto Tecnologico y de Estudios Superiores de Monterrey|Guadalajara|Mexique": {
+    "lat": 20.6774,
+    "lon": -103.3475,
+    "label": "Guadalajara, Mexique",
+    "level": "city"
+  },
+  "Agro - ParisTech|Campus AGRO sur le plateau de Saclay ou Centre de Nancy|France": {
+    "lat": 48.7131,
+    "lon": 2.2016,
+    "label": "Palaiseau (Paris-Saclay), France",
+    "level": "city"
+  },
+  "Budapest University of Technology and Economics|Budapest|Hongrie": {
+    "lat": 47.4984,
+    "lon": 19.0404,
+    "label": "Budapest, Hongrie",
+    "level": "city"
+  },
+  "Campus d'Aix-en-Provence||France": {
+    "lat": 43.5283,
+    "lon": 5.4497,
+    "label": "Aix-en-Provence, France",
+    "level": "city"
+  },
+  "Campus d'Angers||France": {
+    "lat": 47.4716,
+    "lon": -0.552,
+    "label": "Angers, France",
+    "level": "city"
+  },
+  "Campus de Bordeaux||France": {
+    "lat": 44.8412,
+    "lon": -0.5805,
+    "label": "Bordeaux, France",
+    "level": "city"
+  },
+  "Campus de Châlons-en-Champagne||France": {
+    "lat": 48.9539,
+    "lon": 4.3672,
+    "label": "Châlons-en-Champagne, France",
+    "level": "city"
+  },
+  "Campus de Cluny||France": {
+    "lat": 46.4332,
+    "lon": 4.6585,
+    "label": "Cluny, France",
+    "level": "city"
+  },
+  "Campus de Lille||France": {
+    "lat": 50.6339,
+    "lon": 3.0551,
+    "label": "Lille, France",
+    "level": "city"
+  },
+  "Campus de Metz||France": {
+    "lat": 49.1191,
+    "lon": 6.1727,
+    "label": "Metz, France",
+    "level": "city"
+  },
+  "Campus de Paris||France": {
+    "lat": 48.8534,
+    "lon": 2.3488,
+    "label": "Paris, France",
+    "level": "city"
+  },
+  "Campus de Rabat|Sala Al Jadida, Salé|Maroc": {
+    "lat": 33.999,
+    "lon": -6.744,
+    "label": "Sala Al Jadida, Maroc",
+    "level": "city"
+  },
+  "Campus de Rabat||Maroc": {
+    "lat": 34.0132,
+    "lon": -6.8326,
+    "label": "Rabat, Maroc",
+    "level": "city"
+  },
+  "CentraleSupélec|GIF-SUR-YVETTE|France": {
+    "lat": 48.6833,
+    "lon": 2.1333,
+    "label": "Gif-sur-Yvette, France",
+    "level": "city"
+  },
+  "Doshisha University|KYOTO|Japon": {
+    "lat": 35.0211,
+    "lon": 135.7538,
+    "label": "Kyōto, Japon",
+    "level": "city"
+  },
+  "ENAC||France": {
+    "lat": 43.6043,
+    "lon": 1.4437,
+    "label": "Toulouse, France",
+    "level": "city"
+  },
+  "ENSAM Angers (Laval)|Laval|France": {
+    "lat": 48.0725,
+    "lon": -0.7702,
+    "label": "Laval, France",
+    "level": "city"
+  },
+  "ENSAM Casablanca|Casablanca|Maroc": {
+    "lat": 33.5883,
+    "lon": -7.6114,
+    "label": "Casablanca, Maroc",
+    "level": "city"
+  },
+  "ENSAM Meknès|Meknès|Maroc": {
+    "lat": 33.8935,
+    "lon": -5.5473,
+    "label": "Meknès, Maroc",
+    "level": "city"
+  },
+  "ENSAM||France": {
+    "lat": 48.8534,
+    "lon": 2.3488,
+    "label": "Paris, France",
+    "level": "city"
+  },
+  "ESCOLA TÈCNICA SUPERIOR D'ENGINYERIA INDUSTRIAL DE BARCELONA||Espagne": {
+    "lat": 41.3888,
+    "lon": 2.159,
+    "label": "Barcelone, Espagne",
+    "level": "city"
+  },
+  "ESTP||France": {
+    "lat": 48.7963,
+    "lon": 2.3366,
+    "label": "Cachan, France",
+    "level": "city"
+  },
+  "Ecole Nationale Supérieure de Mécanique Microtechniques - SUPMICROTECH||France": {
+    "lat": 47.2488,
+    "lon": 6.0182,
+    "label": "Besançon, France",
+    "level": "city"
+  },
+  "Ecole Nationale d'Ingénieurs de Tunis||Tunisie": {
+    "lat": 36.819,
+    "lon": 10.1658,
+    "label": "Tunis, Tunisie",
+    "level": "city"
+  },
+  "Ecole Navale Brest|LANVEOC|France": {
+    "lat": 48.288,
+    "lon": -4.4628,
+    "label": "Lanvéoc, France",
+    "level": "city"
+  },
+  "Ecole Polytechnique de Montréal|Montréal|Canada": {
+    "lat": 45.5088,
+    "lon": -73.5878,
+    "label": "Montréal, Canada",
+    "level": "city"
+  },
+  "Ecole Supérieure du Soudage et de ses Applications (ESSA)||France": {
+    "lat": 49.3557,
+    "lon": 6.1926,
+    "label": "Yutz, France",
+    "level": "city"
+  },
+  "Ecole d'Ingénieurs d'Antioquia (EIA)|Medellin|Colombie": {
+    "lat": 6.245,
+    "lon": -75.5715,
+    "label": "Medellín, Colombie",
+    "level": "city"
+  },
+  "Ecole de Technologie Supérieure Montréal|Montreal|Canada": {
+    "lat": 45.5088,
+    "lon": -73.5878,
+    "label": "Montréal, Canada",
+    "level": "city"
+  },
+  "Ecole nationale supérieure de mécanique et d'aérotechnique||France": {
+    "lat": 46.5826,
+    "lon": 0.3435,
+    "label": "Poitiers, France",
+    "level": "city"
+  },
+  "Georgia Tech Lorraine et Atlanta|Metz et Atlanta|États-Unis": {
+    "lat": 33.7756,
+    "lon": -84.3963,
+    "label": "Atlanta, États-Unis",
+    "level": "city"
+  },
+  "Hochschule Mannheim|Mannheim|Allemagne": {
+    "lat": 49.4891,
+    "lon": 8.4669,
+    "label": "Mannheim, Allemagne",
+    "level": "city"
+  },
+  "IAE Aix en Provence||France": {
+    "lat": 43.5297,
+    "lon": 5.4474,
+    "label": "Aix-en-Provence, France",
+    "level": "city"
+  },
+  "IFP School|PARIS|France": {
+    "lat": 48.8534,
+    "lon": 2.3488,
+    "label": "Paris, France",
+    "level": "city"
+  },
+  "INSTN (Saclay, Cadarache, Cherbourg)|Cadarache (Saint-Paul-les-Durance) Saclay (Gif-sur-Yvette)|France": {
+    "lat": 48.7244,
+    "lon": 2.1489,
+    "label": "Saclay, France",
+    "level": "city"
+  },
+  "Imperial College|Londres|Royaume-Uni": {
+    "lat": 51.5085,
+    "lon": -0.1257,
+    "label": "Londres, Royaume-Uni",
+    "level": "city"
+  },
+  "Institut de Chalon-sur-Saône||France": {
+    "lat": 46.7806,
+    "lon": 4.8539,
+    "label": "Chalon-sur-Saône, France",
+    "level": "city"
+  },
+  "Institut de Chambéry||France": {
+    "lat": 45.5646,
+    "lon": 5.9178,
+    "label": "Chambéry, France",
+    "level": "city"
+  },
+  "Institut de technologie de Harbin|Harbin|Chine": {
+    "lat": 45.75,
+    "lon": 126.65,
+    "label": "Harbin, Chine",
+    "level": "city"
+  },
+  "Institut de technologie de Karlsruhe|Karlsruhe|Allemagne": {
+    "lat": 49.0094,
+    "lon": 8.4044,
+    "label": "Karlsruhe, Allemagne",
+    "level": "city"
+  },
+  "Institut indien de technologie de Kanpur|Kanpur|Inde": {
+    "lat": 26.4652,
+    "lon": 80.3498,
+    "label": "Kanpur, Inde",
+    "level": "city"
+  },
+  "Institut militaire d'ingénierie|Rio de Janeiro|Brésil": {
+    "lat": -22.9064,
+    "lon": -43.1822,
+    "label": "Rio de Janeiro, Brésil",
+    "level": "city"
+  },
+  "Institute of Science Tokyo|Tokyo|Japon": {
+    "lat": 35.6895,
+    "lon": 139.6917,
+    "label": "Tokyo, Japon",
+    "level": "city"
+  },
+  "Instituto Tecnologico de Buenos Aires|Buenos Aires|Argentine": {
+    "lat": -34.6131,
+    "lon": -58.3772,
+    "label": "Buenos Aires, Argentine",
+    "level": "city"
+  },
+  "KAIST||Corée du Sud": {
+    "lat": 36.3502,
+    "lon": 127.3848,
+    "label": "Daejeon, Corée du Sud",
+    "level": "city"
+  },
+  "Linkoping Institute of Technology|Linköping|Suède": {
+    "lat": 58.4109,
+    "lon": 15.6216,
+    "label": "Linköping, Suède",
+    "level": "city"
+  },
+  "NTNU|Trondheim|Norvège": {
+    "lat": 63.4305,
+    "lon": 10.3951,
+    "label": "Trondheim, Norvège",
+    "level": "city"
+  },
+  "Nanjing University of Aeronautics and Astronautics|Nankin - Nanjing|Chine": {
+    "lat": 32.0673,
+    "lon": 118.7638,
+    "label": "Nankin - Nanjing, Chine",
+    "level": "city"
+  },
+  "National Technical University of Athens||Grèce": {
+    "lat": 37.9838,
+    "lon": 23.7278,
+    "label": "Athènes, Grèce",
+    "level": "city"
+  },
+  "Politecnico di Bari|Bari|Italie": {
+    "lat": 41.1207,
+    "lon": 16.8698,
+    "label": "Bari, Italie",
+    "level": "city"
+  },
+  "Politecnico di Milano|Milan|Italie": {
+    "lat": 45.4643,
+    "lon": 9.1895,
+    "label": "Milan, Italie",
+    "level": "city"
+  },
+  "Politecnico di Torino|Torino|Italie": {
+    "lat": 45.0705,
+    "lon": 7.6868,
+    "label": "Turin, Italie",
+    "level": "city"
+  },
+  "Pontificia Universidad Católica de Valparaiso||Chili": {
+    "lat": -33.036,
+    "lon": -71.6296,
+    "label": "Valparaiso, Chili",
+    "level": "city"
+  },
+  "Queensland University of Technology|Brisbane (St Lucia)|Australie": {
+    "lat": -27.4679,
+    "lon": 153.0281,
+    "label": "Brisbane, Australie",
+    "level": "city"
+  },
+  "Royal Institute of Technology (KTH)|Stockholm|Suède": {
+    "lat": 59.3294,
+    "lon": 18.0687,
+    "label": "Stockholm, Suède",
+    "level": "city"
+  },
+  "Royal Institute of Technology/SCI (KTH)|Stockholm|Suède": {
+    "lat": 59.3294,
+    "lon": 18.0687,
+    "label": "Stockholm, Suède",
+    "level": "city"
+  },
+  "SUPELEC (Rennes, Gif, Metz)|Gif-sur-Yvette, Metz ou Rennes|France": {
+    "lat": 48.6833,
+    "lon": 2.1333,
+    "label": "Gif-sur-Yvette, France",
+    "level": "city"
+  },
+  "UNESP Sao Paulo|Guaratinguetá|Brésil": {
+    "lat": -22.8164,
+    "lon": -45.1925,
+    "label": "Guaratinguetá, Brésil",
+    "level": "city"
+  },
+  "UNICAMP|Campinas|Brésil": {
+    "lat": -22.9056,
+    "lon": -47.0608,
+    "label": "Campinas, Brésil",
+    "level": "city"
+  },
+  "UT Istanbul|ISTANBUL|Turquie": {
+    "lat": 41.0138,
+    "lon": 28.9497,
+    "label": "Istanbul, Turquie",
+    "level": "city"
+  },
+  "Universidade Estácio Belém|Belém (Etat de Para)|Brésil": {
+    "lat": -1.4558,
+    "lon": -48.5044,
+    "label": "Belém, Brésil",
+    "level": "city"
+  },
+  "Universidade Federal de Minas Gerais|Belo Horizonte|Brésil": {
+    "lat": -19.9208,
+    "lon": -43.9378,
+    "label": "Belo Horizonte, Brésil",
+    "level": "city"
+  },
+  "Universiti Teknologi Petronas|Seri Iskandar|Malaisie": {
+    "lat": 4.3599,
+    "lon": 100.9849,
+    "label": "Seri Iskandar, Malaisie",
+    "level": "city"
+  },
+  "Université Austral|Pilar (à environ 50km au nord-ouest du centre de Buenos Aires)|Argentine": {
+    "lat": -34.4587,
+    "lon": -58.914,
+    "label": "Pilar, Argentine",
+    "level": "city"
+  },
+  "Université Autonome de Yucatan|Mérida|Mexique": {
+    "lat": 20.967,
+    "lon": -89.6232,
+    "label": "Mérida, Mexique",
+    "level": "city"
+  },
+  "Université Beihang||Chine": {
+    "lat": 39.9075,
+    "lon": 116.3972,
+    "label": "Pékin, Chine",
+    "level": "city"
+  },
+  "Université Carlos III|Madrid|Espagne": {
+    "lat": 40.4165,
+    "lon": -3.7026,
+    "label": "Madrid, Espagne",
+    "level": "city"
+  },
+  "Université Del Norte|Baranquilla|Colombie": {
+    "lat": 10.9977,
+    "lon": -74.7911,
+    "label": "Baranquilla, Colombie",
+    "level": "city"
+  },
+  "Université EAFIT|Medellin|Colombie": {
+    "lat": 6.245,
+    "lon": -75.5715,
+    "label": "Medellín, Colombie",
+    "level": "city"
+  },
+  "Université El Bosque|Bogota|Colombie": {
+    "lat": 4.6097,
+    "lon": -74.0817,
+    "label": "Bogota, Colombie",
+    "level": "city"
+  },
+  "Université Estaduale d'Amazonie|Manaus|Brésil": {
+    "lat": -3.1019,
+    "lon": -60.025,
+    "label": "Manaus, Brésil",
+    "level": "city"
+  },
+  "Université Fédérale Rio Grande do Norte|Natal|Brésil": {
+    "lat": -5.795,
+    "lon": -35.2094,
+    "label": "Natal, Brésil",
+    "level": "city"
+  },
+  "Université Fédérale de Bahia|Salvador de Bahia|Brésil": {
+    "lat": -12.9822,
+    "lon": -38.4813,
+    "label": "Salvador de Bahia, Brésil",
+    "level": "city"
+  },
+  "Université Fédérale de Ceara|Fortaleza|Brésil": {
+    "lat": -3.7172,
+    "lon": -38.5431,
+    "label": "Fortaleza, Brésil",
+    "level": "city"
+  },
+  "Université Fédérale de Espirito Santo|Vitoria|Brésil": {
+    "lat": -20.3194,
+    "lon": -40.3378,
+    "label": "Vitória, Brésil",
+    "level": "city"
+  },
+  "Université Fédérale de Itajuba|Recife|Brésil": {
+    "lat": -22.4256,
+    "lon": -45.4528,
+    "label": "Itajubá, Brésil",
+    "level": "city"
+  },
+  "Université Fédérale de Para|Belém|Brésil": {
+    "lat": -1.4558,
+    "lon": -48.5044,
+    "label": "Belém, Brésil",
+    "level": "city"
+  },
+  "Université Fédérale de Pernambuco|Recife|Brésil": {
+    "lat": -8.0539,
+    "lon": -34.8811,
+    "label": "Recife, Brésil",
+    "level": "city"
+  },
+  "Université Fédérale de Rio de Janeiro|Rio de Janeiro|Brésil": {
+    "lat": -22.9064,
+    "lon": -43.1822,
+    "label": "Rio de Janeiro, Brésil",
+    "level": "city"
+  },
+  "Université Ibero-americana|Mexico|Mexique": {
+    "lat": 19.4326,
+    "lon": -99.1332,
+    "label": "Mexico, Mexique",
+    "level": "city"
+  },
+  "Université Libre de Colombie|Bogota|Colombie": {
+    "lat": 4.6097,
+    "lon": -74.0817,
+    "label": "Bogota, Colombie",
+    "level": "city"
+  },
+  "Université MIE|Tsu City|Japon": {
+    "lat": 34.6629,
+    "lon": 135.1759,
+    "label": "Tsu City, Japon",
+    "level": "city"
+  },
+  "Université Nationale de Colombie|Bogota|Colombie": {
+    "lat": 4.6097,
+    "lon": -74.0817,
+    "label": "Bogota, Colombie",
+    "level": "city"
+  },
+  "Université Nationale de Cordoba|Cordoba|Argentine": {
+    "lat": -31.4065,
+    "lon": -64.1885,
+    "label": "Córdoba, Argentine",
+    "level": "city"
+  },
+  "Université Nationale de Cuyo|Mendoza|Argentine": {
+    "lat": -32.8895,
+    "lon": -68.8458,
+    "label": "Mendoza, Argentine",
+    "level": "city"
+  },
+  "Université Nationale du Littoral|Santa Fé|Argentine": {
+    "lat": -31.6488,
+    "lon": -60.7087,
+    "label": "Santa Fe, Argentine",
+    "level": "city"
+  },
+  "Université Polytechnique de Madrid/ETSII|Madrid|Espagne": {
+    "lat": 40.4165,
+    "lon": -3.7026,
+    "label": "Madrid, Espagne",
+    "level": "city"
+  },
+  "Université Pontificia Bolivariana Bucaramanga|Medellin|Colombie": {
+    "lat": 6.245,
+    "lon": -75.5715,
+    "label": "Medellín, Colombie",
+    "level": "city"
+  },
+  "Université Pontificia Javeriana|Bogota|Colombie": {
+    "lat": 4.6097,
+    "lon": -74.0817,
+    "label": "Bogota, Colombie",
+    "level": "city"
+  },
+  "Université RWTH Aachen University|Aix la Chapelle|Allemagne": {
+    "lat": 50.7766,
+    "lon": 6.0834,
+    "label": "Aix-la-Chapelle, Allemagne",
+    "level": "city"
+  },
+  "Université Shanghai JiaoTong|Shanghai|Chine": {
+    "lat": 31.2222,
+    "lon": 121.4581,
+    "label": "Shanghai, Chine",
+    "level": "city"
+  },
+  "Université Texas A&M|College Station - Texas|États-Unis": {
+    "lat": 30.6184,
+    "lon": -96.3456,
+    "label": "College Station - Texas, États-Unis",
+    "level": "city"
+  },
+  "Université Tongji|Shanghai|Chine": {
+    "lat": 31.2222,
+    "lon": 121.4581,
+    "label": "Shanghai, Chine",
+    "level": "city"
+  },
+  "Université Xi'an Jiaotong|Xi'An|Chine": {
+    "lat": 34.2583,
+    "lon": 108.9286,
+    "label": "Xi'an, Chine",
+    "level": "city"
+  },
+  "Université d'Auckland|Auckland|Nouvelle-Zélande": {
+    "lat": -36.8485,
+    "lon": 174.7635,
+    "label": "Auckland, Nouvelle-Zélande",
+    "level": "city"
+  },
+  "Université de Brasilia|Brasilia|Brésil": {
+    "lat": -15.7797,
+    "lon": -47.9297,
+    "label": "Brasilia, Brésil",
+    "level": "city"
+  },
+  "Université de Bristol|Bristol|Royaume-Uni": {
+    "lat": 51.4552,
+    "lon": -2.5966,
+    "label": "Bristol, Royaume-Uni",
+    "level": "city"
+  },
+  "Université de Cardiff|Cardiff|Royaume-Uni": {
+    "lat": 51.48,
+    "lon": -3.18,
+    "label": "Cardiff, Royaume-Uni",
+    "level": "city"
+  },
+  "Université de Chongqing|Chongqing|Chine": {
+    "lat": 29.5603,
+    "lon": 106.5577,
+    "label": "Chongqing, Chine",
+    "level": "city"
+  },
+  "Université de Cranfield|Cranfield|Royaume-Uni": {
+    "lat": 52.0687,
+    "lon": -0.6088,
+    "label": "Cranfield, Royaume-Uni",
+    "level": "city"
+  },
+  "Université de Heriot-Watt, site Orcades|îles Orcades|Royaume-Uni": {
+    "lat": 58.9809,
+    "lon": -2.9605,
+    "label": "Kirkwall (Îles Orcades), Royaume-Uni",
+    "level": "city"
+  },
+  "Université de Heriot-Watt|Edimbourg|Royaume-Uni": {
+    "lat": 55.9521,
+    "lon": -3.1965,
+    "label": "Édimbourg, Royaume-Uni",
+    "level": "city"
+  },
+  "Université de Lancaster|Lancaster|Royaume-Uni": {
+    "lat": 54.047,
+    "lon": -2.801,
+    "label": "Lancaster, Royaume-Uni",
+    "level": "city"
+  },
+  "Université de Laval-Alérion|Québec|Canada": {
+    "lat": 46.8123,
+    "lon": -71.2145,
+    "label": "Québec, Canada",
+    "level": "city"
+  },
+  "Université de Lodz|Lodz|Pologne": {
+    "lat": 51.7706,
+    "lon": 19.4739,
+    "label": "Łódź, Pologne",
+    "level": "city"
+  },
+  "Université de Los Andes-UNIANDES|Bogota|Colombie": {
+    "lat": 4.6097,
+    "lon": -74.0817,
+    "label": "Bogota, Colombie",
+    "level": "city"
+  },
+  "Université de Loughborough|Loughborough|Royaume-Uni": {
+    "lat": 52.7667,
+    "lon": -1.2,
+    "label": "Loughborough, Royaume-Uni",
+    "level": "city"
+  },
+  "Université de Lund|Lund|Suède": {
+    "lat": 55.7058,
+    "lon": 13.1932,
+    "label": "Lund, Suède",
+    "level": "city"
+  },
+  "Université de Melbourne|Melbourne|Australie": {
+    "lat": -37.814,
+    "lon": 144.9633,
+    "label": "Melbourne, Australie",
+    "level": "city"
+  },
+  "Université de Naples Frederic II|Naples|Italie": {
+    "lat": 40.8522,
+    "lon": 14.2681,
+    "label": "Naples, Italie",
+    "level": "city"
+  },
+  "Université de New South Wales|Sydney|Australie": {
+    "lat": -33.8678,
+    "lon": 151.2073,
+    "label": "Sydney, Australie",
+    "level": "city"
+  },
+  "Université de Pise|Pise|Italie": {
+    "lat": 43.7085,
+    "lon": 10.4036,
+    "label": "Pise, Italie",
+    "level": "city"
+  },
+  "Université de Queensland|Brisbane (St Lucia)|Australie": {
+    "lat": -27.4679,
+    "lon": 153.0281,
+    "label": "Brisbane, Australie",
+    "level": "city"
+  },
+  "Université de Sao Paulo|Sao Paulo|Brésil": {
+    "lat": -23.5475,
+    "lon": -46.6361,
+    "label": "São Paulo, Brésil",
+    "level": "city"
+  },
+  "Université de Sherbrooke|Sherbrooke|Canada": {
+    "lat": 45.4001,
+    "lon": -71.8991,
+    "label": "Sherbrooke, Canada",
+    "level": "city"
+  },
+  "Université de Southampton|Southampton|Royaume-Uni": {
+    "lat": 50.904,
+    "lon": -1.4043,
+    "label": "Southampton, Royaume-Uni",
+    "level": "city"
+  },
+  "Université de Strathclyde|Glasgow|Royaume-Uni": {
+    "lat": 55.8651,
+    "lon": -4.2576,
+    "label": "Glasgow, Royaume-Uni",
+    "level": "city"
+  },
+  "Université de Toronto||Canada": {
+    "lat": 43.6533,
+    "lon": -79.3839,
+    "label": "Toronto, Canada",
+    "level": "city"
+  },
+  "Université de Valladolid/ETSII|Valladolid|Espagne": {
+    "lat": 41.6554,
+    "lon": -4.7235,
+    "label": "Valladolid, Espagne",
+    "level": "city"
+  },
+  "Université de technologie de Brno|BRNO|République tchèque": {
+    "lat": 49.1952,
+    "lon": 16.608,
+    "label": "Brno, République tchèque",
+    "level": "city"
+  },
+  "Université du Pays Basque/ETSI|Bilbao|Espagne": {
+    "lat": 43.2627,
+    "lon": -2.9253,
+    "label": "Bilbao, Espagne",
+    "level": "city"
+  },
+  "Université du Québec à Rimouski, site Lévis|Lévi|Canada": {
+    "lat": 46.8033,
+    "lon": -71.1779,
+    "label": "Lévis, Canada",
+    "level": "city"
+  },
+  "Université du Québec à Rimouski|Rimouski|Canada": {
+    "lat": 48.4488,
+    "lon": -68.524,
+    "label": "Rimouski, Canada",
+    "level": "city"
+  },
+  "Université du Salento|Lecce|Italie": {
+    "lat": 40.3548,
+    "lon": 18.1724,
+    "label": "Lecce, Italie",
+    "level": "city"
+  },
+  "Université polytechnique de Bucarest|Bucarest|Roumanie": {
+    "lat": 44.4323,
+    "lon": 26.1063,
+    "label": "Bucarest, Roumanie",
+    "level": "city"
+  },
+  "Université polytechnique de Valence/ETSII|Valence|Espagne": {
+    "lat": 39.4739,
+    "lon": -0.3797,
+    "label": "Valence, Espagne",
+    "level": "city"
+  },
+  "Université technique de Dresde|Dresde|Allemagne": {
+    "lat": 51.0509,
+    "lon": 13.7383,
+    "label": "Dresde, Allemagne",
+    "level": "city"
+  },
+  "Université technologique de Pereira|Pereira|Colombie": {
+    "lat": 4.8143,
+    "lon": -75.6949,
+    "label": "Pereira, Colombie",
+    "level": "city"
+  },
+  "Université tecnologique de Panama|Panama|Panama": {
+    "lat": 9.0,
+    "lon": -80.0,
+    "label": "Panama, Panama",
+    "level": "city"
+  },
+  "Universités américaines||États-Unis": {
+    "lat": 39.76,
+    "lon": -98.5,
+    "label": "États-Unis",
+    "level": "country"
+  },
+  "West University||Suède": {
+    "lat": 58.2837,
+    "lon": 12.2886,
+    "label": "Trollhättan, Suède",
+    "level": "city"
+  },
+  "ENSAM  Casablanca|Casablanca|Maroc": {
+    "lat": 33.5731,
+    "lon": -7.5898,
+    "label": "Casablanca, Maroc",
+    "level": "city"
+  },
+  "ENSAM Angers (Laval)||France": {
+    "lat": 48.0698,
+    "lon": -0.77,
+    "label": "Laval, France",
+    "level": "city"
+  },
+  "HU Ankara|ANKARA|Turquie": {
+    "lat": 39.9334,
+    "lon": 32.8597,
+    "label": "Ankara, Turquie",
+    "level": "city"
+  },
+  "Université Catholique de Rio|Rio de Janeiro|Brésil": {
+    "lat": -22.9068,
+    "lon": -43.1729,
+    "label": "Rio de Janeiro, Brésil",
+    "level": "city"
+  },
+  "Université Fédérale de Sao Carlos||Brésil": {
+    "lat": -22.0087,
+    "lon": -47.8909,
+    "label": "São Carlos, Brésil",
+    "level": "city"
+  }
+}

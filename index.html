@@ -3,10 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a6a65">
+<link rel="manifest" href="manifest.json">
 <title>Vœux de mobilité AMWay</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -14,30 +17,70 @@
   <header class="top">
     <div class="brand">
       <h1>Vœux de mobilité AMWay</h1>
-      <p>333 parcours relevés sur amway.ensam.eu le 14 novembre 2026</p>
+      <p id="subtitle">Chargement des parcours…</p>
     </div>
     <label class="search" for="q">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
       <input id="q" type="search" placeholder="Rechercher une école, une ville, un mot dans les fiches…" autocomplete="off" aria-label="Rechercher dans les vœux">
       <kbd>/</kbd>
     </label>
-    <button class="btn filters-toggle" id="openFilters" type="button" aria-controls="filters">Filtres <span id="nActive" class="num"></span></button>
+    <div class="top-actions">
+      <button class="btn" id="openMap" type="button" title="Voir les vœux filtrés sur une carte">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M9 18l-6 3V6l6-3 6 3 6-3v15l-6 3-6-3z"/><path d="M9 3v15M15 6v15"/></svg>
+        <span>Carte</span>
+      </button>
+      <button class="btn" id="openCompare" type="button" title="Comparer jusqu'à 4 vœux">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/></svg>
+        <span>Comparer</span>
+        <span class="num badge" id="cmpCount" hidden>0</span>
+      </button>
+      <button class="btn" id="openProfile" type="button" title="Mon profil, mon rang et mon classement">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-3.6 3.6-6 8-6s8 2.4 8 6"/></svg>
+        <span id="profileBtnLabel">Profil</span>
+      </button>
+      <button class="theme-switch" id="themeToggle" type="button" role="switch" aria-checked="false" aria-label="Basculer entre le thème clair et sombre" title="Changer de thème">
+        <span class="ts-ico ts-sun" aria-hidden="true">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4m11.4-11.4 1.4-1.4"/></svg>
+        </span>
+        <span class="ts-ico ts-moon" aria-hidden="true">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        </span>
+        <span class="ts-knob" aria-hidden="true"></span>
+      </button>
+      <button class="btn filters-toggle" id="openFilters" type="button" aria-controls="filters" title="Afficher ou masquer les filtres">Filtres <span id="nActive" class="num"></span></button>
+    </div>
   </header>
 
   <div class="main">
     <aside class="filters" id="filters" aria-label="Filtres">
-      <div class="f-head"><h2>Filtrer</h2><button class="linkbtn" id="reset" type="button">Tout effacer</button></div>
+      <div class="f-head">
+        <h2>Filtrer</h2>
+        <div style="display:flex;gap:10px;align-items:center">
+          <button class="linkbtn" id="reset" type="button">Tout effacer</button>
+          <button class="btn icon-btn f-close" id="closeFilters" type="button" title="Masquer les filtres" aria-label="Masquer les filtres">×</button>
+        </div>
+      </div>
+      <div class="rank-quick" id="rankQuick"></div>
       <button class="btn fav-filter" id="favFilter" type="button" aria-pressed="false">
         <span style="display:inline-flex;gap:6px;align-items:center"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6-4.5-4.2 6.1-.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Ma sélection seulement</span>
         <span class="num" id="favCount">0</span>
       </button>
+      <button class="btn hidden-filter" id="hiddenFilter" type="button" aria-pressed="false" hidden>
+        <span>Afficher les masqués</span>
+        <span class="num" id="hiddenCount">0</span>
+      </button>
       <div id="facets"></div>
       <div class="source">
         <p>Données recopiées du site AMWay. Vérifiez chaque fiche sur le site avant de formuler vos vœux.</p>
-        <p>Raccourcis : <kbd>/</kbd> recherche, <kbd>j</kbd> <kbd>k</kbd> vœu suivant ou précédent.</p>
-        <p>Votre sélection est gardée dans ce navigateur uniquement. Utilisez « Copier ma sélection » pour la conserver ailleurs.</p>
+        <p>Classements historiques : campagnes 2023-24 (1A, 2A, 2B) et 2025-26 (2A). À titre indicatif uniquement.</p>
+        <p>Raccourcis : <kbd>/</kbd> recherche, <kbd>j</kbd> <kbd>←</kbd> <kbd>↑</kbd> précédent, <kbd>k</kbd> <kbd>→</kbd> <kbd>↓</kbd> suivant.</p>
+        <p>Votre profil, votre rang, vos notes et votre classement sont gardés localement dans ce navigateur. Utilisez l'export dans « Profil » pour sauvegarder ailleurs.</p>
       </div>
     </aside>
+
+    <button class="filters-edge-toggle" id="filtersEdgeToggle" type="button" aria-controls="filters" aria-label="Replier ou afficher les filtres" title="Replier les filtres">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
 
     <section class="listcol" id="listcol" aria-label="Liste des vœux">
       <div class="summary">
@@ -47,11 +90,14 @@
             <select id="sort">
               <option value="pays">Pays</option>
               <option value="places">Places (décroissant)</option>
+              <option value="rang_asc">Rang max (plus sélectif)</option>
+              <option value="rang_desc">Rang max (plus accessible)</option>
               <option value="nom">Nom du parcours</option>
               <option value="site">Ordre du site</option>
             </select>
           </label>
-          <button class="btn" id="copyFav" type="button" hidden>Copier ma sélection</button>
+          <button class="btn" id="copyLink" type="button" title="Copier l'URL avec les filtres actuels">Partager</button>
+          <button class="btn" id="copyFav" type="button" hidden>Copier sélection</button>
         </div>
         <div class="chips" id="chips"></div>
       </div>
@@ -61,10 +107,102 @@
     <article class="detail" id="detail" aria-label="Fiche du vœu" aria-live="polite"></article>
   </div>
 </div>
+
+<!-- Modale de bienvenue (première visite) -->
+<div class="modal" id="welcomeModal" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle" hidden>
+  <div class="modal-card modal-sm">
+    <div class="modal-head">
+      <div>
+        <h2 id="welcomeTitle">Bienvenue sur Vœux AMWay</h2>
+        <p class="hint">Personnalisez votre exploration en une seconde.</p>
+      </div>
+    </div>
+    <div class="modal-body">
+      <p style="margin:0">Renseignez votre <b>nom</b> et votre <b>classement</b> pour voir directement sur chaque vœu si vous êtes au-dessus ou en dessous du dernier rang admis les années précédentes, avec le nombre de places d'écart.</p>
+      <form class="welcome-form" id="welcomeForm">
+        <div class="field-row">
+          <label class="field-lbl" for="welcomeNameInput">Nom / prénom</label>
+          <input type="text" id="welcomeNameInput" placeholder="ex. Alice" maxlength="60" autocomplete="given-name" autofocus>
+        </div>
+        <div class="field-row">
+          <label class="field-lbl" for="welcomeLevelInput">Mon année / étape actuelle</label>
+          <select id="welcomeLevelInput">
+            <option value="">Tout afficher (1A, 2A, 2B, 2C)</option>
+            <option value="1A">1A (départs 2027-28)</option>
+            <option value="2A">2A (départs 2026-27)</option>
+            <option value="2B">2B</option>
+            <option value="2C">2C</option>
+          </select>
+        </div>
+        <div class="field-row">
+          <label class="field-lbl" for="welcomeRankInput">Classement</label>
+          <input type="number" id="welcomeRankInput" min="1" max="10000" step="1" placeholder="ex. 350">
+        </div>
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Enregistrer</button>
+          <button class="btn" type="button" id="welcomeSkip">Plus tard</button>
+        </div>
+      </form>
+      <p class="hint" style="margin:0">Toutes vos données (nom, rang, classement, notes) sont conservées <b>uniquement sur votre PC</b>, dans votre navigateur. Rien n'est envoyé vers un serveur et vous pourrez tout modifier ou effacer à tout moment dans « Profil ».</p>
+    </div>
+  </div>
+</div>
+
+<!-- Modale Profil & Classement -->
+<div class="modal" id="profileModal" role="dialog" aria-modal="true" aria-labelledby="profileTitle" hidden>
+  <div class="modal-card modal-wide">
+    <div class="modal-head">
+      <div>
+        <h2 id="profileTitle">Mon profil &amp; classement des vœux</h2>
+        <p class="hint">Stocké localement dans ce navigateur. Rien n'est envoyé vers un serveur.</p>
+      </div>
+      <button class="btn" type="button" data-close-modal="profileModal">Fermer</button>
+    </div>
+    <div class="modal-body" id="profileBody"></div>
+  </div>
+</div>
+
+<!-- Modale Carte globale -->
+<div class="modal" id="mapModal" role="dialog" aria-modal="true" aria-labelledby="mapTitle" hidden>
+  <div class="modal-card modal-xl">
+    <div class="modal-head">
+      <div>
+        <h2 id="mapTitle">Carte des vœux filtrés</h2>
+        <p class="hint" id="mapSubtitle">Visualisez les destinations correspondant à vos filtres actifs.</p>
+      </div>
+      <button class="btn" type="button" data-close-modal="mapModal">Fermer</button>
+    </div>
+    <div class="modal-body" style="padding:0;overflow:hidden">
+      <div id="globalMap" class="global-map"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Modale Comparateur -->
+<div class="modal" id="compareModal" role="dialog" aria-modal="true" aria-labelledby="compareTitle" hidden>
+  <div class="modal-card modal-xl">
+    <div class="modal-head">
+      <div>
+        <h2 id="compareTitle">Comparateur de vœux</h2>
+        <p class="hint">Comparez jusqu'à 4 vœux côte à côte.</p>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+        <label class="cmp-diff-toggle"><input type="checkbox" id="cmpDiffOnly"> Masquer les lignes identiques</label>
+        <button class="btn" type="button" id="cmpLoadTop">Charger mon Top 4</button>
+        <button class="btn" type="button" id="cmpClear">Vider</button>
+        <button class="btn" type="button" data-close-modal="compareModal">Fermer</button>
+      </div>
+    </div>
+    <div class="modal-body" id="compareBody"></div>
+  </div>
+</div>
+
+<input type="file" id="importFile" accept=".json,application/json" hidden>
 <div class="scrim" id="scrim"></div>
 <div class="toast" id="toast" role="status"></div>
 <div class="copybox" id="copybox"><div><b>Copiez le texte ci-dessous</b><textarea id="copyText" readonly></textarea><button class="btn" id="copyClose" type="button">Fermer</button></div></div>
 
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script src="js/app.js"></script>
 </body>
 </html>
