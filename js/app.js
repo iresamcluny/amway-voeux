@@ -555,23 +555,26 @@ function hlText(str){
 }
 
 function itemHTML(d){
-  var meta = '<span class="tag' + (d.isDD ? " dd" : "") + '">' + esc(TS_SHORT[d.ts] || d.ts) + '</span>';
-  if (d.s) meta += '<span>' + d.s + ' sem.</span>';
-  if (d.pl != null) meta += '<span class="num">' + d.pl + ' place' + (d.pl > 1 ? "s" : "") + '</span>';
-  if (d.lg.length) meta += '<span>' + esc(d.lg.join(" / ")) + '</span>';
-  d.aff.forEach(function(a){ meta += '<span class="aff" title="' + esc(AFF_LABEL[a]||a) + '">' + esc(a) + '</span>'; });
+  // Une ligne de texte pour la nature du parcours, puis des pastilles seulement pour ce qui aide à choisir.
+  var infos = [];
+  if (d.s) infos.push(d.s + " semestre" + (d.s > 1 ? "s" : ""));
+  if (d.pl != null) infos.push(d.pl + " place" + (d.pl > 1 ? "s" : ""));
+  if (d.lg.length) infos.push(d.lg.join(" / "));
+  if (d.aff.length) infos.push(d.aff.join(", "));
+  var infosHTML = '<b' + (d.isDD ? ' class="dd"' : '') + '>' + esc(TS_SHORT[d.ts] || d.ts) + '</b>' + (infos.length ? " · " : "") +
+    infos.map(function(x, i){ return '<span>' + esc(x) + (i < infos.length - 1 ? " ·" : "") + '</span>'; }).join(" ");
+  var meta = "";
   if (d.latest && d.latest.rang_max != null){
     var rd = rankDiffInfo(d.latest, profile.rank);
-    meta += '<span class="rank-pill" title="Rang max ' + esc(d.latest.annee + " " + d.latest.etape) + '">Rang max ' + rangTxt(d.latest) + '</span>';
-    if (rd) meta += '<span class="rank-pill ' + rd.cls + '">' + esc(rd.short) + '</span>';
+    meta += '<span class="rank-pill' + (rd ? " " + rd.cls : "") + '" title="' + esc(d.latest.annee + " " + d.latest.etape) + '">Rang max ' + rangTxt(d.latest) + (rd ? " · " + esc(rd.short) : "") + '</span>';
   } else if (d.autre){
     meta += '<span class="rank-pill" title="Autre étape : non comparé à votre rang">Rang max ' + rangTxt(d.autre) + ' en ' + esc(d.autre.etape) + '</span>';
   }
   if (d.recent && d.recent.places != null && d.recent.inscrits != null && d.recent.inscrits < d.recent.places){
     var libres = d.recent.places - d.recent.inscrits;
-    meta += '<span class="tension-pill" title="' + d.recent.inscrits + ' inscrits pour ' + d.recent.places + ' places en ' + esc(d.recent.annee) + '">Non complet (' + libres + ' libre' + (libres > 1 ? "s" : "") + ')</span>';
+    meta += '<span class="tension-pill" title="' + d.recent.inscrits + ' inscrits pour ' + d.recent.places + ' places en ' + esc(d.recent.annee) + '">' + libres + ' place' + (libres > 1 ? "s" : "") + ' restée' + (libres > 1 ? "s" : "") + ' libre' + (libres > 1 ? "s" : "") + '</span>';
   }
-  if (d.vie) meta += '<span class="vie-pill" title="Coût de la vie : ' + esc(vieMot(d)) + ' (3 = ville moyenne française)">Vie ' + vieTxt(d) + '</span>';
+  if (d.vie) meta += '<span class="vie-pill" title="Coût de la vie : ' + esc(vieMot(d)) + ' (3 = ville moyenne française)">Coût de la vie ' + vieTxt(d) + '</span>';
   var av = avisDe(d);
   if (av.length) meta += '<span class="avis-pill">' + av.length + ' avis, ' + fmtN(noteMoyenne(av)) + '/5</span>';
   if (profile.notes[d.id] && String(profile.notes[d.id]).trim()){
@@ -583,12 +586,16 @@ function itemHTML(d){
   var ordIdx = profile.order.indexOf(d.id);
   var ph = getPhoto(d);
   var thumb = ph && ph.img ? '<img class="r-thumb logo-mode" src="' + esc(ph.img) + '" alt="' + esc(ph.alt || d.e) + '" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' : '';
+  // L'école n'est pas répétée quand le titre la nomme déjà.
+  var lieu = [d.v, state.sort === "pays" ? "" : d.p].filter(Boolean).join(", ");
+  var sousTitre = [lieu && d.t.indexOf(d.e) >= 0 ? "" : d.e, lieu].filter(Boolean).join(" · ");
   return '<li class="item' + (state.cur === d.id ? " cur" : "") + (isHid ? " is-hidden" : "") + '" data-li="' + d.id + '">' +
     thumb +
     '<button type="button" class="row" data-id="' + d.id + '">' +
       '<span class="r-title">' + (ordIdx >= 0 ? '<span class="aff" style="margin-right:6px">#' + (ordIdx + 1) + '</span>' : '') + hlText(d.t) + '</span>' +
-      '<span class="r-sub">' + hlText([d.e, [d.v, state.sort === "pays" ? "" : d.p].filter(Boolean).join(", ")].filter(Boolean).join(" · ")) + '</span>' +
-      '<span class="r-meta">' + meta + '</span>' +
+      '<span class="r-sub">' + hlText(sousTitre) + '</span>' +
+      '<span class="r-infos">' + infosHTML + '</span>' +
+      (meta ? '<span class="r-meta">' + meta + '</span>' : '') +
     '</button>' +
     '<div class="row-acts">' +
       '<button type="button" class="star" data-star="' + d.id + '" aria-pressed="' + on + '" aria-label="' + (on ? "Retirer de ma sélection" : "Ajouter à ma sélection") + '" title="' + (on ? "Retirer de ma sélection" : "Ajouter à ma sélection") + '">' + STAR + '</button>' +
@@ -611,7 +618,7 @@ function renderList(){
   }).join("");
   document.getElementById("chips").hidden = !ch.length;
   var nA = ch.length;
-  document.getElementById("nActive").textContent = nA ? "(" + nA + ")" : "";
+  document.getElementById("nActive").textContent = nA || "";
   document.getElementById("reset").disabled = !nA;
 
   var h = "";
@@ -688,24 +695,65 @@ function renderDetail(){
   var h = '<div class="d-inner">';
   h += '<div class="d-bar">' +
        '<button class="btn close-detail" type="button" data-close>← Liste</button>' +
-       '<button class="btn' + (on ? " on" : "") + '" type="button" data-star="' + d.id + '" aria-pressed="' + on + '">' + STAR + (on ? "Dans ma sélection" : "Ajouter") + '</button>' +
-       '<button class="btn' + (inCmp ? " cmp-on" : "") + '" type="button" data-cmp="' + d.id + '" aria-pressed="' + inCmp + '">' + (inCmp ? "✓ Comparé" : "Comparer") + '</button>' +
-       '<button class="btn' + (hasNote ? " note-on" : "") + '" type="button" data-note-toggle="' + d.id + '" aria-expanded="' + hasNote + '">' + (hasNote ? "Note ✓" : "Note") + '</button>' +
-       '<button class="btn' + (isHid ? " hide-on" : "") + '" type="button" data-hide="' + d.id + '" aria-pressed="' + isHid + '" title="Masquer ce vœu de la liste principale">' + (isHid ? "Réafficher" : "Masquer") + '</button>' +
-       '<button class="btn" type="button" data-copy="' + d.id + '">Copier</button>' +
+       '<button class="btn' + (on ? " on" : "") + '" type="button" data-star="' + d.id + '" aria-pressed="' + on + '" title="' + (on ? "Retirer de ma sélection" : "Ajouter à ma sélection") + '">' + STAR + '<span>' + (on ? "Dans ma sélection" : "Ajouter") + '</span></button>' +
        '<span class="sp"></span>' +
        '<button class="btn" type="button" data-step="-1"' + (idx > 0 ? "" : " disabled") + ' aria-label="Vœu précédent">←</button>' +
        '<span class="hint num">' + (idx >= 0 ? (idx + 1) + " / " + current.length : "hors filtre") + '</span>' +
        '<button class="btn" type="button" data-step="1"' + (idx >= 0 && idx < current.length - 1 ? "" : " disabled") + ' aria-label="Vœu suivant">→</button>' +
+       '</div>';
+  h += '<p class="eyebrow">Vœu n° ' + d.id + ' sur le site · départ ' + esc(yearLabel(d.y)) + '</p>';
+  h += '<h2 class="d-title">' + esc(d.t) + '</h2>';
+  h += '<p class="d-where"><b>' + esc(d.e) + '</b>' + (d.v ? " · " + esc(d.v) : "") + " · " + esc(d.p) + '</p>';
+
+  h += '<div class="d-actions">' +
+       '<button class="btn' + (inCmp ? " cmp-on" : "") + '" type="button" data-cmp="' + d.id + '" aria-pressed="' + inCmp + '">' + (inCmp ? "✓ Comparé" : "Comparer") + '</button>' +
+       '<button class="btn' + (hasNote ? " note-on" : "") + '" type="button" data-note-toggle="' + d.id + '" aria-expanded="' + hasNote + '">' + (hasNote ? "Note ✓" : "Note") + '</button>' +
+       '<button class="btn' + (isHid ? " hide-on" : "") + '" type="button" data-hide="' + d.id + '" aria-pressed="' + isHid + '" title="Masquer ce vœu de la liste principale">' + (isHid ? "Réafficher" : "Masquer") + '</button>' +
+       '<button class="btn" type="button" data-copy="' + d.id + '">Copier</button>' +
        '</div>';
   h += '<div class="d-note-box" id="dNoteBox"' + (hasNote ? '' : ' hidden') + '>' +
        '<div class="d-note-head"><span>Ma note personnelle (locale)</span>' +
        '<button class="linkbtn" type="button" data-note-clear="' + d.id + '">Effacer</button></div>' +
        '<textarea id="dNoteInput" data-detail-note="' + d.id + '" placeholder="Écrivez une note sur ce vœu (même sans l\'ajouter à votre sélection)…">' + esc(curNote) + '</textarea>' +
        '</div>';
-  h += '<p class="eyebrow">Vœu n° ' + d.id + ' sur le site · départ ' + esc(yearLabel(d.y)) + '</p>';
-  h += '<h2 class="d-title">' + esc(d.t) + '</h2>';
-  h += '<p class="d-where"><b>' + esc(d.e) + '</b>' + (d.v ? " · " + esc(d.v) : "") + " · " + esc(d.p) + '</p>';
+
+  // Bandeau comparaison rang utilisateur vs dernier rang max
+  if (d.latest && d.latest.rang_max != null){
+    var rd = rankDiffInfo(d.latest, profile.rank);
+    if (rd){
+      h += '<div class="rank-banner ' + rd.cls + '">' +
+           '<span><b>' + esc(rd.label) + '</b> · ' + esc(rd.detail) + ' (votre rang : <b>#' + esc(fmtN(profile.rank)) + '</b> vs rang max <b>' + rangTxt(d.latest) + '</b>)</span>' +
+           '<span class="hint">' + esc(d.latest.annee + " · " + d.latest.etape) + '</span>' +
+           '</div>';
+    } else {
+      h += '<div class="rank-banner">' +
+           '<span>Dernier rang max connu : <b>' + rangTxt(d.latest) + '</b> (' + esc(d.latest.annee + " · " + d.latest.etape) + ')</span>' +
+           '<button type="button" class="linkbtn" data-open-profile>Renseigner mon rang</button>' +
+           '</div>';
+    }
+  } else if (d.autre){
+    h += '<div class="rank-banner"><span>Dernier rang max connu : <b>' + rangTxt(d.autre) + '</b> (' + esc(d.autre.annee + " · " + d.autre.etape) + '). Il n\'est pas comparé à votre rang : ce n\'est pas la même étape.</span></div>';
+  }
+
+  // L'essentiel en grand, le reste en liste.
+  var cles = [
+    ["Places", d.pl != null ? String(d.pl) : "—"],
+    ["Durée", d.s ? d.s + " semestre" + (d.s > 1 ? "s" : "") : "—"],
+    ["Langue", d.lg.join(" / ") || "—"]
+  ];
+  if (d.vie) cles.push(["Coût de la vie" + (d.vie.estime ? " (estimé)" : ""), vieTxt(d), vieMot(d)]);
+  h += '<dl class="facts">' + cles.map(function(x){ return '<div class="fact"><dt>' + esc(x[0]) + '</dt><dd class="big">' + esc(x[1]) + '</dd>' + (x[2] ? '<dd class="hint">' + esc(x[2]) + '</dd>' : '') + '</div>'; }).join("") + '</dl>';
+  var facts = [];
+  if (d.cl) facts.push(["Classement à dépasser", d.cl]);
+  facts.push(["Type de parcours suivi", d.ts]);
+  facts.push(["Type de parcours", d.tp]);
+  facts.push(["Affectation", d.aff.map(function(a){ return AFF_LABEL[a]||a; }).join(", ")]);
+  if (f["Début du séjour d'études"]) facts.push(["Début du séjour", fmtDate(f["Début du séjour d'études"])]);
+  if (f["Campus 2A"]) facts.push(["Campus 2A", f["Campus 2A"]]);
+  if (f["Frais de scolarité chez partenaire"] && f["Frais de scolarité chez partenaire"].length <= 60) facts.push(["Frais chez le partenaire", f["Frais de scolarité chez partenaire"]]);
+  h += '<dl class="details">' + facts.map(function(x){ return '<div><dt>' + esc(x[0]) + '</dt><dd>' + esc(x[1]) + '</dd></div>'; }).join("") + '</dl>';
+  if (d.vie) h += '<p class="hint vie-source">Coût de la vie, loyer compris : 3/5 = ville moyenne française. ' + (d.vie.estime ? "Estimé d'après " + esc(d.vie.source) + "." : "Source : " + (d.vie.source === "Numbeo" ? '<a href="https://www.numbeo.com/cost-of-living/" target="_blank" rel="noopener">Numbeo</a>' : '<a href="https://unef.fr/" target="_blank" rel="noopener">enquête UNEF</a>') + ".") + '</p>';
+  if (d.th.length) h += '<div class="themes">' + d.th.map(function(t){ return '<span class="tag">' + esc(t) + '</span>'; }).join("") + '</div>';
 
   // Aperçu carte (ville dans le pays) + photo cliquable du lieu
   var loc = getLoc(d);
@@ -735,44 +783,10 @@ function renderDetail(){
 
   // Liens Wikipédia dans l'ordre exact : Université · Ville · Pays
   var wikiBtns = [];
-  if (d.e) wikiBtns.push('<a class="wiki-link" href="' + esc(schoolWiki) + '" target="_blank" rel="noopener">Wikipédia · ' + esc(d.e) + ' ↗</a>');
-  if (d.v) wikiBtns.push('<a class="wiki-link" href="' + esc(wikiUrl(d.v)) + '" target="_blank" rel="noopener">Wikipédia · ' + esc(d.v) + ' ↗</a>');
-  if (d.p) wikiBtns.push('<a class="wiki-link" href="' + esc(wikiUrl(d.p)) + '" target="_blank" rel="noopener">Wikipédia · ' + esc(d.p) + ' ↗</a>');
-  if (wikiBtns.length) h += '<div class="wiki-row">' + wikiBtns.join("") + '</div>';
-
-  // Bandeau comparaison rang utilisateur vs dernier rang max
-  if (d.latest && d.latest.rang_max != null){
-    var rd = rankDiffInfo(d.latest, profile.rank);
-    if (rd){
-      h += '<div class="rank-banner ' + rd.cls + '">' +
-           '<span><b>' + esc(rd.label) + '</b> · ' + esc(rd.detail) + ' (votre rang : <b>#' + esc(fmtN(profile.rank)) + '</b> vs rang max <b>' + rangTxt(d.latest) + '</b>)</span>' +
-           '<span class="hint">' + esc(d.latest.annee + " · " + d.latest.etape) + '</span>' +
-           '</div>';
-    } else {
-      h += '<div class="rank-banner">' +
-           '<span>Dernier rang max connu : <b>' + rangTxt(d.latest) + '</b> (' + esc(d.latest.annee + " · " + d.latest.etape) + ')</span>' +
-           '<button type="button" class="linkbtn" data-open-profile>Renseigner mon rang</button>' +
-           '</div>';
-    }
-  } else if (d.autre){
-    h += '<div class="rank-banner"><span>Dernier rang max connu : <b>' + rangTxt(d.autre) + '</b> (' + esc(d.autre.annee + " · " + d.autre.etape) + '). Il n\'est pas comparé à votre rang : ce n\'est pas la même étape.</span></div>';
-  }
-
-  var facts = [];
-  facts.push(["Places", d.pl != null ? String(d.pl) : "—", true]);
-  facts.push(["Semestres", d.s ? String(d.s) : "—", true]);
-  if (d.vie) facts.push(["Coût de la vie" + (d.vie.estime ? " (estimé)" : ""), vieTxt(d), true, vieMot(d)]);
-  if (d.cl) facts.push(["Classement à dépasser", d.cl, true]);
-  facts.push(["Type de parcours suivi", d.ts]);
-  facts.push(["Type de parcours", d.tp]);
-  facts.push(["Affectation", d.aff.map(function(a){ return AFF_LABEL[a]||a; }).join(", ")]);
-  facts.push(["Langue d'enseignement", d.lg.join(" / ") || "—"]);
-  if (f["Début du séjour d'études"]) facts.push(["Début du séjour", fmtDate(f["Début du séjour d'études"])]);
-  if (f["Campus 2A"]) facts.push(["Campus 2A", f["Campus 2A"]]);
-  if (f["Frais de scolarité chez partenaire"] && f["Frais de scolarité chez partenaire"].length <= 60) facts.push(["Frais chez le partenaire", f["Frais de scolarité chez partenaire"]]);
-  h += '<dl class="facts">' + facts.map(function(x){ return '<div class="fact"><dt>' + esc(x[0]) + '</dt><dd' + (x[2] ? ' class="big"' : '') + '>' + esc(x[1]) + '</dd>' + (x[3] ? '<dd class="hint">' + esc(x[3]) + '</dd>' : '') + '</div>'; }).join("") + '</dl>';
-  if (d.vie) h += '<p class="hint vie-source">Coût de la vie, loyer compris : 3/5 = ville moyenne française. ' + (d.vie.estime ? "Estimé d'après " + esc(d.vie.source) + "." : "Source : " + (d.vie.source === "Numbeo" ? '<a href="https://www.numbeo.com/cost-of-living/" target="_blank" rel="noopener">Numbeo</a>' : '<a href="https://unef.fr/" target="_blank" rel="noopener">enquête UNEF</a>') + ".") + '</p>';
-  if (d.th.length) h += '<div class="themes">' + d.th.map(function(t){ return '<span class="tag">' + esc(t) + '</span>'; }).join("") + '</div>';
+  if (d.e) wikiBtns.push('<a class="wiki-link" href="' + esc(schoolWiki) + '" target="_blank" rel="noopener">' + esc(d.e) + ' ↗</a>');
+  if (d.v) wikiBtns.push('<a class="wiki-link" href="' + esc(wikiUrl(d.v)) + '" target="_blank" rel="noopener">' + esc(d.v) + ' ↗</a>');
+  if (d.p) wikiBtns.push('<a class="wiki-link" href="' + esc(wikiUrl(d.p)) + '" target="_blank" rel="noopener">' + esc(d.p) + ' ↗</a>');
+  if (wikiBtns.length) h += '<div class="wiki-row"><span class="hint">Sur Wikipédia :</span>' + wikiBtns.join("") + '</div>';
 
   h += avisHTML(d);
 
@@ -821,9 +835,6 @@ function renderDetail(){
 
   var lk = "";
   LINKS.forEach(function(l){ var v = f[l[0]]; if (v) lk += '<div><small>' + esc(l[1]) + '</small>' + linkify(v) + '</div>'; });
-  if (d.e) lk += '<div><small>Wikipédia (université)</small><a href="' + esc(schoolWiki) + '" target="_blank" rel="noopener">' + esc(schoolWiki) + '</a></div>';
-  if (d.v) lk += '<div><small>Wikipédia (ville)</small><a href="' + esc(wikiUrl(d.v)) + '" target="_blank" rel="noopener">' + esc(wikiUrl(d.v)) + '</a></div>';
-  if (d.p) lk += '<div><small>Wikipédia (pays)</small><a href="' + esc(wikiUrl(d.p)) + '" target="_blank" rel="noopener">' + esc(wikiUrl(d.p)) + '</a></div>';
   if (lk) h += '<section class="sec"><h3>Liens</h3><div class="links">' + lk + '</div></section>';
 
   Object.keys(f).forEach(function(k){

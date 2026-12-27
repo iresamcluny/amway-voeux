@@ -1,5 +1,5 @@
 /* Service Worker minimal : met en cache l'application et les JSON pour consultation hors ligne. */
-var CACHE = "amway-voeux-v2";
+var CACHE = "amway-voeux-v3";
 var ASSETS = [
   "./",
   "./index.html",
