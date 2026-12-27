@@ -28,9 +28,9 @@ deploy/               exemple de vhost Apache et script de déploiement
 
 ## Fonctionnalités
 
-- **Modale de bienvenue (1re visite)** : propose de saisir son **nom** et son **classement** (avec mention explicite que tout reste conservé uniquement sur le PC, dans le navigateur).
+- **Modale de bienvenue (1re visite)** : demande seulement son **rang**, et son année si on veut (avec mention explicite que tout reste conservé uniquement sur l'appareil, dans le navigateur).
 - **Profil local (`localStorage`)** :
-  - nom et rang de l'utilisateur (affichés dans l'en-tête et le panneau de filtres) ;
+  - rang de l'utilisateur (affiché dans l'en-tête et le panneau de filtres) ;
   - **classement ordonné** de sa sélection (`↑` / `↓`, retrait, accès rapide à la fiche et au comparateur) ;
   - **notes personnelles** sur n'importe quel vœu (**même sans l'ajouter à sa sélection**) via le bouton **`Note`** dans chaque fiche, avec pastille **Note** en direct dans la liste ;
   - **export / import JSON**, **export CSV** et copie texte.
