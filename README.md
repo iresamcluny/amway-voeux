@@ -97,7 +97,7 @@ puis ouvrir <http://localhost:8000>.
 
 ## Confidentialité
 
-Seul un avis envoyé volontairement part vers le serveur (note, année, texte, pseudo facultatif). Une empreinte salée de l'adresse IP sert à limiter les envois en masse ; elle ne compte plus après une heure et elle est effacée à l'envoi suivant. Le reste ne quitte pas l'appareil : le nom, le rang, la sélection ordonnée, les notes, le comparateur, le thème et l'état des filtres sont stockés **uniquement en local dans votre navigateur** (`localStorage`).
+Seul un avis envoyé volontairement part vers le serveur (note, année, texte, nom ou buque facultatif). Une empreinte salée de l'adresse IP sert à limiter les envois en masse ; elle ne compte plus après une heure et elle est effacée à l'envoi suivant. Le reste ne quitte pas l'appareil : le nom, le rang, la sélection ordonnée, les notes, le comparateur, le thème et l'état des filtres sont stockés **uniquement en local dans votre navigateur** (`localStorage`).
 
 ## Modifier et vérifier les données
 
