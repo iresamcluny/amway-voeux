@@ -1,5 +1,5 @@
 /* Service Worker minimal : met en cache l'application et les JSON pour consultation hors ligne. */
-var CACHE = "amway-voeux-v3";
+var CACHE = "amway-voeux-v4";
 var ASSETS = [
   "./",
   "./index.html",
@@ -15,7 +15,7 @@ var ASSETS = [
   "./data/city_photos.json",
   "./data/meta.json",
   "./data/cout_vie.json"
-];
+].concat("ar au br ca cl cn co cz de es fr gb gr hu in it jp kr ma mx my no nz pa pl ro se tn tr us".split(" ").map(function(c){ return "./icones/drapeaux/" + c + ".png"; }));
 
 self.addEventListener("install", function(e){
   e.waitUntil(

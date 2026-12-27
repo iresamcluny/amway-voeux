@@ -21,6 +21,7 @@ scripts/cout_de_la_vie.py calcule data/cout_vie.json (notes, sources et estimati
 api/, admin/          avis : API publique et page de validation (PHP + SQLite)
 scripts/anonymiser_classements.py remplace par une tranche de 10 les rangs qui désigneraient un élève
 scripts/update_from_amway.py resynchronise les vœux depuis amway.ensam.eu
+icones/drapeaux/      drapeaux des pays, tirés de flag-icons 7.10.0 (licence MIT)
 manifest.json, sw.js  installation sur téléphone et mode hors ligne
 deploy/               exemple de vhost Apache et script de déploiement
 ```
