@@ -344,10 +344,22 @@ function avisDe(d){
 }
 function noteMoyenne(l){ return Math.round(l.reduce(function(s, a){ return s + a.note; }, 0) / l.length * 10) / 10; }
 
+/* Drapeaux en images : les emoji drapeaux ne s'affichent pas sous Windows. Un pays absent d'ici s'affiche sans drapeau.
+   Ajouter un pays : son code ici, icones/drapeaux/<code>.png (flag-icons, 72 × 54) et la liste de sw.js. */
+var DRAPEAUX = {
+  "Allemagne":"de","Argentine":"ar","Australie":"au","Brésil":"br","Canada":"ca","Chili":"cl","Chine":"cn","Colombie":"co",
+  "Corée du Sud":"kr","Espagne":"es","États-Unis":"us","France":"fr","Grèce":"gr","Hongrie":"hu","Inde":"in","Italie":"it",
+  "Japon":"jp","Malaisie":"my","Maroc":"ma","Mexique":"mx","Norvège":"no","Nouvelle-Zélande":"nz","Panama":"pa","Pologne":"pl",
+  "République tchèque":"cz","Roumanie":"ro","Royaume-Uni":"gb","Suède":"se","Tunisie":"tn","Turquie":"tr"
+};
+function drapeau(pays){
+  return DRAPEAUX[pays] ? '<img class="drapeau" src="icones/drapeaux/' + DRAPEAUX[pays] + '.png" alt="" width="20" height="15">' : "";
+}
+
 var FACETS = [
   {k:"acc", label:"Accessibilité (vs mon rang)", get:function(d){return [accessCat(d)];}, order:["Dans les rangs","Hors rang","Non comparable","Rang non saisi"]},
   {k:"aff", label:"Affectation", get:function(d){return d.aff;}, fmt:function(v){return AFF_LABEL[v]||v;}, order:["1A","2A","2B","2C"]},
-  {k:"p", label:"Pays", get:function(d){return [d.p];}, show:8},
+  {k:"p", label:"Pays", get:function(d){return [d.p];}, ico:drapeau, show:8},
   {k:"ts", label:"Type de parcours suivi", get:function(d){return [d.ts];}},
   {k:"dd", label:"Double diplôme", get:function(d){return [d.isDD ? "Oui" : "Non"];}, order:["Oui","Non"]},
   {k:"lg", label:"Langue d'enseignement", get:function(d){return d.lg;}},
@@ -473,7 +485,7 @@ function renderFacets(){
     shown.forEach(function(v){
       var n = cnt[v] || 0, on = state.sel[f.k].has(v), id = "f-" + f.k + "-" + keys.indexOf(v);
       inner += '<label class="opt' + (n ? "" : " zero") + '" for="' + id + '"><input type="checkbox" id="' + id + '" data-f="' + f.k + '" data-v="' + esc(v) + '"' + (on ? " checked" : "") + '>' +
-           '<span class="lab">' + esc(f.fmt ? f.fmt(v) : v) + '</span><span class="cnt">' + n + '</span></label>';
+           '<span class="lab">' + (f.ico ? f.ico(v) : "") + esc(f.fmt ? f.fmt(v) : v) + '</span><span class="cnt">' + n + '</span></label>';
     });
     if (f.show && keys.length > f.show){
       inner += '<button type="button" class="linkbtn more" data-more="' + f.k + '">' + (state.expanded[f.k] ? "Afficher moins" : "Afficher les " + keys.length) + '</button>';
@@ -587,13 +599,14 @@ function itemHTML(d){
   var ph = getPhoto(d);
   var thumb = ph && ph.img ? '<img class="r-thumb logo-mode" src="' + esc(ph.img) + '" alt="' + esc(ph.alt || d.e) + '" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' : '';
   // L'école n'est pas répétée quand le titre la nomme déjà.
-  var lieu = [d.v, state.sort === "pays" ? "" : d.p].filter(Boolean).join(", ");
-  var sousTitre = [lieu && d.t.indexOf(d.e) >= 0 ? "" : d.e, lieu].filter(Boolean).join(" · ");
+  var pays = state.sort === "pays" ? "" : d.p;
+  var sousTitre = [(d.v || pays) && d.t.indexOf(d.e) >= 0 ? "" : d.e, d.v].filter(Boolean).join(" · ");
+  var paysHTML = pays ? (sousTitre ? (d.v ? ", " : " · ") : "") + '<span class="pays">' + drapeau(pays) + hlText(pays) + '</span>' : "";
   return '<li class="item' + (state.cur === d.id ? " cur" : "") + (isHid ? " is-hidden" : "") + '" data-li="' + d.id + '">' +
     thumb +
     '<button type="button" class="row" data-id="' + d.id + '">' +
       '<span class="r-title">' + (ordIdx >= 0 ? '<span class="aff" style="margin-right:6px">#' + (ordIdx + 1) + '</span>' : '') + hlText(d.t) + '</span>' +
-      '<span class="r-sub">' + hlText(sousTitre) + '</span>' +
+      '<span class="r-sub">' + hlText(sousTitre) + paysHTML + '</span>' +
       '<span class="r-infos">' + infosHTML + '</span>' +
       (meta ? '<span class="r-meta">' + meta + '</span>' : '') +
     '</button>' +
@@ -632,7 +645,7 @@ function renderList(){
     h += '<div class="empty"><p>Aucun vœu ne correspond à ces critères.</p><button class="btn" type="button" data-reset>Effacer les filtres</button></div>';
   } else if (state.sort === "pays"){
     var g = null, buf = [];
-    var flush = function(){ if (g !== null){ h += '<div class="group"><span>' + esc(g) + '</span><span>' + buf.length + '</span></div><ul class="items">' + buf.map(itemHTML).join("") + '</ul>'; } };
+    var flush = function(){ if (g !== null){ h += '<div class="group"><span>' + drapeau(g) + esc(g) + '</span><span>' + buf.length + '</span></div><ul class="items">' + buf.map(itemHTML).join("") + '</ul>'; } };
     current.forEach(function(d){ if (d.p !== g){ flush(); g = d.p; buf = []; } buf.push(d); });
     flush();
   } else {
@@ -703,7 +716,7 @@ function renderDetail(){
        '</div>';
   h += '<p class="eyebrow">Vœu n° ' + d.id + ' sur le site · départ ' + esc(yearLabel(d.y)) + '</p>';
   h += '<h2 class="d-title">' + esc(d.t) + '</h2>';
-  h += '<p class="d-where"><b>' + esc(d.e) + '</b>' + (d.v ? " · " + esc(d.v) : "") + " · " + esc(d.p) + '</p>';
+  h += '<p class="d-where"><b>' + esc(d.e) + '</b>' + (d.v ? " · " + esc(d.v) : "") + " · " + '<span class="pays">' + drapeau(d.p) + esc(d.p) + '</span></p>';
 
   h += '<div class="d-actions">' +
        '<button class="btn' + (inCmp ? " cmp-on" : "") + '" type="button" data-cmp="' + d.id + '" aria-pressed="' + inCmp + '">' + (inCmp ? "✓ Comparé" : "Comparer") + '</button>' +
@@ -785,7 +798,7 @@ function renderDetail(){
   var wikiBtns = [];
   if (d.e) wikiBtns.push('<a class="wiki-link" href="' + esc(schoolWiki) + '" target="_blank" rel="noopener">' + esc(d.e) + ' ↗</a>');
   if (d.v) wikiBtns.push('<a class="wiki-link" href="' + esc(wikiUrl(d.v)) + '" target="_blank" rel="noopener">' + esc(d.v) + ' ↗</a>');
-  if (d.p) wikiBtns.push('<a class="wiki-link" href="' + esc(wikiUrl(d.p)) + '" target="_blank" rel="noopener">' + esc(d.p) + ' ↗</a>');
+  if (d.p) wikiBtns.push('<a class="wiki-link" href="' + esc(wikiUrl(d.p)) + '" target="_blank" rel="noopener">' + drapeau(d.p) + esc(d.p) + ' ↗</a>');
   if (wikiBtns.length) h += '<div class="wiki-row"><span class="hint">Sur Wikipédia :</span>' + wikiBtns.join("") + '</div>';
 
   h += avisHTML(d);
@@ -955,7 +968,7 @@ function renderProfileModal(){
            '<div class="pref-main">' +
              '<button type="button" class="pref-title" data-pref-open="' + id + '">' + esc(d.t) + '</button>' +
              '<div class="pref-meta">' +
-               '<span>' + esc(d.e + (d.v ? " · " + d.v : "") + " · " + d.p) + '</span>' +
+               '<span>' + esc(d.e + (d.v ? " · " + d.v : "") + " · ") + drapeau(d.p) + esc(d.p) + '</span>' +
                (d.pl != null ? '<span class="num">' + d.pl + ' pl.</span>' : '') +
                (d.latest && d.latest.rang_max != null ? '<span class="rank-pill">Rang max ' + rangTxt(d.latest) + ' (' + esc(d.latest.annee) + ')</span>' : '') +
                (rd ? '<span class="rank-pill ' + rd.cls + '">' + esc(rd.short) + '</span>' : '') +
@@ -1026,7 +1039,7 @@ function renderCompareModal(){
   }
   var rows = [
     ["Établissement", function(d){ return esc(d.e || "—"); }],
-    ["Lieu", function(d){ return esc((d.v ? d.v + ", " : "") + d.p); }],
+    ["Lieu", function(d){ return esc(d.v ? d.v + ", " : "") + drapeau(d.p) + esc(d.p); }],
     ["Type", function(d){ return esc(d.ts); }],
     ["Parcours", function(d){ return esc(d.tp); }],
     ["Places", function(d){ return '<span class="num">' + (d.pl != null ? d.pl : "—") + '</span>'; }],
@@ -1061,7 +1074,7 @@ function renderCompareModal(){
       var ls = [];
       if (d.e) ls.push('<a href="' + esc(sw) + '" target="_blank" rel="noopener">' + esc(d.e) + '</a>');
       if (d.v) ls.push('<a href="' + esc(wikiUrl(d.v)) + '" target="_blank" rel="noopener">' + esc(d.v) + '</a>');
-      if (d.p) ls.push('<a href="' + esc(wikiUrl(d.p)) + '" target="_blank" rel="noopener">' + esc(d.p) + '</a>');
+      if (d.p) ls.push('<a href="' + esc(wikiUrl(d.p)) + '" target="_blank" rel="noopener">' + drapeau(d.p) + esc(d.p) + '</a>');
       return ls.join(" · ") || "—";
     }]
   ];
@@ -1143,7 +1156,7 @@ function renderGlobalMap(){
       fillOpacity: 0.9
     }).addTo(leafletLayer);
 
-    var pop = '<div class="map-popup"><b>' + esc(g.label) + ' (' + g.items.length + ')</b><ul>';
+    var pop = '<div class="map-popup"><b>' + drapeau(g.items[0].p) + esc(g.label) + ' (' + g.items.length + ')</b><ul>';
     g.items.slice(0, 12).forEach(function(d){
       var rd = d.latest && d.latest.rang_max != null ? rankDiffInfo(d.latest, profile.rank) : null;
       var meta = [d.pl != null ? d.pl + " pl." : "", d.latest && d.latest.rang_max != null ? "rang max " + rangTxt(d.latest) : "", rd ? rd.short : ""].filter(Boolean).join(" · ");
