@@ -28,9 +28,9 @@ deploy/               exemple de vhost Apache et script de déploiement
 
 ## Fonctionnalités
 
-- **Modale de bienvenue (1re visite)** : propose de saisir son **nom** et son **classement** (avec mention explicite que tout reste conservé uniquement sur le PC, dans le navigateur).
+- **Modale de bienvenue (1re visite)** : demande seulement son **rang**, et son année si on veut (avec mention explicite que tout reste conservé uniquement sur l'appareil, dans le navigateur).
 - **Profil local (`localStorage`)** :
-  - nom et rang de l'utilisateur (affichés dans l'en-tête et le panneau de filtres) ;
+  - rang de l'utilisateur (affiché dans l'en-tête et le panneau de filtres) ;
   - **classement ordonné** de sa sélection (`↑` / `↓`, retrait, accès rapide à la fiche et au comparateur) ;
   - **notes personnelles** sur n'importe quel vœu (**même sans l'ajouter à sa sélection**) via le bouton **`Note`** dans chaque fiche, avec pastille **Note** en direct dans la liste ;
   - **export / import JSON**, **export CSV** et copie texte.
@@ -97,7 +97,7 @@ puis ouvrir <http://localhost:8000>.
 
 ## Confidentialité
 
-Seul un avis envoyé volontairement part vers le serveur (note, année, texte, pseudo facultatif). Une empreinte salée de l'adresse IP sert à limiter les envois en masse ; elle ne compte plus après une heure et elle est effacée à l'envoi suivant. Le reste ne quitte pas l'appareil : le nom, le rang, la sélection ordonnée, les notes, le comparateur, le thème et l'état des filtres sont stockés **uniquement en local dans votre navigateur** (`localStorage`).
+Seul un avis envoyé volontairement part vers le serveur (note, année, texte, nom ou buque facultatif). Une empreinte salée de l'adresse IP sert à limiter les envois en masse ; elle ne compte plus après une heure et elle est effacée à l'envoi suivant. Le reste ne quitte pas l'appareil : le nom, le rang, la sélection ordonnée, les notes, le comparateur, le thème et l'état des filtres sont stockés **uniquement en local dans votre navigateur** (`localStorage`).
 
 ## Modifier et vérifier les données
 

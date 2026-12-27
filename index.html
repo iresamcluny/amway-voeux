@@ -127,14 +127,14 @@
       </div>
     </div>
     <div class="modal-body">
-      <p style="margin:0">Renseignez votre <b>nom</b> et votre <b>classement</b> pour voir directement sur chaque vœu si vous êtes au-dessus ou en dessous du dernier rang admis les années précédentes, avec le nombre de places d'écart.</p>
+      <p style="margin:0">Renseignez votre <b>rang</b> pour voir directement sur chaque vœu si vous êtes au-dessus ou en dessous du dernier rang admis les années précédentes, avec le nombre de places d'écart.</p>
       <form class="welcome-form" id="welcomeForm">
         <div class="field-row">
-          <label class="field-lbl" for="welcomeNameInput">Nom / prénom</label>
-          <input type="text" id="welcomeNameInput" placeholder="ex. Alice" maxlength="60" autocomplete="given-name" autofocus>
+          <label class="field-lbl" for="welcomeRankInput">Mon rang</label>
+          <input type="number" id="welcomeRankInput" min="1" max="10000" step="1" placeholder="ex. 350" inputmode="numeric" autofocus>
         </div>
         <div class="field-row">
-          <label class="field-lbl" for="welcomeLevelInput">Mon année / étape actuelle</label>
+          <label class="field-lbl" for="welcomeLevelInput">Mon année (facultatif)</label>
           <select id="welcomeLevelInput">
             <option value="">Tout afficher (1A, 2A, 2B, 2C)</option>
             <option value="1A">1A (départs 2027-28)</option>
@@ -143,16 +143,12 @@
             <option value="2C">2C</option>
           </select>
         </div>
-        <div class="field-row">
-          <label class="field-lbl" for="welcomeRankInput">Classement</label>
-          <input type="number" id="welcomeRankInput" min="1" max="10000" step="1" placeholder="ex. 350">
-        </div>
         <div class="form-actions">
           <button class="btn primary" type="submit">Enregistrer</button>
           <button class="btn" type="button" id="welcomeSkip">Plus tard</button>
         </div>
       </form>
-      <p class="hint" style="margin:0">Toutes vos données (nom, rang, classement, notes) sont conservées <b>uniquement sur votre PC</b>, dans votre navigateur. Rien n'est envoyé vers un serveur et vous pourrez tout modifier ou effacer à tout moment dans « Profil ».</p>
+      <p class="hint" style="margin:0">Toutes vos données (rang, classement, notes) sont conservées <b>uniquement sur votre appareil</b>, dans votre navigateur. Rien n'est envoyé vers un serveur et vous pourrez tout modifier ou effacer à tout moment dans « Profil ».</p>
     </div>
   </div>
 </div>
@@ -216,7 +212,7 @@
           <textarea id="avisTexte" name="texte" rows="6" maxlength="3000"></textarea>
         </div>
         <div class="field-row">
-          <label class="field-lbl" for="avisAuteur">Prénom ou pseudo (facultatif, affiché avec l'avis)</label>
+          <label class="field-lbl" for="avisAuteur">Nom ou buque (facultatif, affiché avec l'avis)</label>
           <input type="text" id="avisAuteur" name="auteur" maxlength="60" autocomplete="off">
         </div>
         <div class="champ-cache" aria-hidden="true"><label>Ne pas remplir <input type="text" name="site" tabindex="-1" autocomplete="off"></label></div>

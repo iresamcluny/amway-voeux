@@ -244,13 +244,12 @@ var ONBOARD_KEY = "amway-voeux-onboarded-v1";
 var MAX_CMP = 4;
 
 function loadProfile(){
-  var p = { name: "", level: "", rank: null, order: [], hidden: [], notes: {}, compare: [] };
+  var p = { level: "", rank: null, order: [], hidden: [], notes: {}, compare: [] };
   try {
     var raw = localStorage.getItem(PROFILE_KEY);
     if (raw){
       var parsed = JSON.parse(raw);
       if (parsed && typeof parsed === "object"){
-        if (typeof parsed.name === "string") p.name = parsed.name.trim().slice(0, 60);
         if (["1A","2A","2B","2C"].indexOf(parsed.level) >= 0) p.level = parsed.level;
         var r = parseInt(parsed.rank, 10);
         p.rank = (!isNaN(r) && r > 0) ? r : null;
@@ -314,7 +313,7 @@ function updateHeaderBadges(){
   var pb = document.getElementById("profileBtnLabel");
   if (pb){
     var parts = [];
-    parts.push(profile.name ? profile.name : "Profil");
+    parts.push("Profil");
     if (profile.rank != null) parts.push("#" + profile.rank);
     pb.textContent = parts.join(" · ");
   }
@@ -930,11 +929,10 @@ function renderProfileModal(){
   h += '<div class="prof-box">' +
        '<h3>Mon profil &amp; classement</h3>' +
        '<form class="rank-form" id="rankForm">' +
-       '<input type="text" id="nameInput" maxlength="60" placeholder="Nom / prénom" value="' + esc(profile.name || "") + '" aria-label="Mon nom">' +
        '<select id="levelInput" aria-label="Mon étape"><option value="">Étape</option>' + ["1A","2A","2B","2C"].map(function(l){ return '<option' + (profile.level === l ? " selected" : "") + '>' + l + '</option>'; }).join("") + '</select>' +
        '<input type="number" id="rankInput" min="1" max="5000" step="1" placeholder="Rang (ex. 350)" value="' + (profile.rank != null ? profile.rank : "") + '" aria-label="Mon rang">' +
        '<button class="btn primary" type="submit">Enregistrer</button>' +
-       (profile.rank != null || profile.name || profile.level ? '<button class="btn" type="button" id="rankClear">Effacer</button>' : '') +
+       (profile.rank != null || profile.level ? '<button class="btn" type="button" id="rankClear">Effacer</button>' : '') +
        '</form>' +
        '<p class="hint" style="margin:0">' + (profile.rank != null ? (within + " / " + totalHist + " vœux comparables sont dans vos rangs (≤ rang max).") : "Saisissez votre rang pour voir l'écart sur chaque vœu.") + '</p>' +
        '</div>';
@@ -994,9 +992,7 @@ function renderProfileModal(){
 
   document.getElementById("rankForm").addEventListener("submit", function(e){
     e.preventDefault();
-    var nm = document.getElementById("nameInput").value.trim().slice(0, 60);
     var val = parseInt(document.getElementById("rankInput").value, 10);
-    profile.name = nm;
     profile.level = document.getElementById("levelInput").value;
     profile.rank = (!isNaN(val) && val > 0) ? val : null;
     saveProfile();
@@ -1004,11 +1000,10 @@ function renderProfileModal(){
     render();
     renderDetail();
     renderProfileModal();
-    toast("Profil enregistré" + (profile.name ? " (" + profile.name + ")" : "") + (profile.rank != null ? " · #" + profile.rank : ""));
+    toast("Profil enregistré" + (profile.rank != null ? " · #" + profile.rank : ""));
   });
   var rc = document.getElementById("rankClear");
   if (rc) rc.addEventListener("click", function(){
-    profile.name = "";
     profile.level = "";
     profile.rank = null;
     state.sel.acc.clear();
@@ -1236,7 +1231,6 @@ function exportJSON(){
   var payload = {
     version: 1,
     exported_at: new Date().toISOString(),
-    name: profile.name,
     level: profile.level,
     rank: profile.rank,
     order: profile.order,
@@ -1297,7 +1291,6 @@ function ficheText(d){
 function favText(){
   var a = profile.order.map(function(id){ return BY[id]; }).filter(Boolean);
   var meta = [];
-  if (profile.name) meta.push(profile.name);
   meta.push(a.length + " vœux");
   if (profile.rank != null) meta.push("mon rang : #" + profile.rank);
   var head = "Ma sélection AMWay (" + meta.join(", ") + ")\n\n";
@@ -1420,12 +1413,10 @@ function markOnboarded(){
 }
 document.getElementById("welcomeForm").addEventListener("submit", function(e){
   e.preventDefault();
-  var nm = document.getElementById("welcomeNameInput").value.trim().slice(0, 60);
   var lvlEl = document.getElementById("welcomeLevelInput");
   var lvl = lvlEl ? lvlEl.value : "";
   var val = parseInt(document.getElementById("welcomeRankInput").value, 10);
   var changed = false;
-  if (nm){ profile.name = nm; changed = true; }
   if (["1A","2A","2B","2C"].indexOf(lvl) >= 0){
     profile.level = lvl;
     state.sel.aff.clear();
@@ -1439,7 +1430,7 @@ document.getElementById("welcomeForm").addEventListener("submit", function(e){
     render();
     if (current.length && current.indexOf(BY[state.cur]) < 0){ state.cur = current[0].id; renderList(); }
     renderDetail();
-    var msg = nm ? "Bienvenue " + nm + " !" : "Profil enregistré";
+    var msg = "Profil enregistré";
     if (lvl) msg += " · " + lvl;
     if (!isNaN(val) && val > 0) msg += " · Rang #" + val;
     toast(msg);
@@ -1547,7 +1538,6 @@ document.getElementById("importFile").addEventListener("change", function(e){
     try {
       var data = JSON.parse(String(reader.result));
       if (!data || typeof data !== "object" || Array.isArray(data)) throw new Error("Format invalide");
-      profile.name = typeof data.name === "string" ? data.name.trim().slice(0, 60) : "";
       if (["1A","2A","2B","2C"].indexOf(data.level) >= 0) profile.level = data.level;
       var r = parseInt(data.rank, 10);
       profile.rank = (!isNaN(r) && r > 0 && r <= 10000) ? r : null;
@@ -1792,10 +1782,10 @@ chargerAvis();
 // Première visite : inviter l'utilisateur à renseigner son classement
 var alreadyOnboarded = false;
 try { alreadyOnboarded = localStorage.getItem(ONBOARD_KEY) === "1"; } catch(e){}
-if (!alreadyOnboarded && profile.rank == null && !profile.name && !state.sharedSel){
+if (!alreadyOnboarded && profile.rank == null && !state.sharedSel){
   openModal("welcomeModal");
   setTimeout(function(){
-    var inp = document.getElementById("welcomeNameInput");
+    var inp = document.getElementById("welcomeRankInput");
     if (inp) inp.focus();
   }, 50);
 }
